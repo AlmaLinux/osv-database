@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:104763",
+  "summary": "Moderate: libmodulemd security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "libmodulemd"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.13.0-2.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "libmodulemd-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.13.0-2.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "libmodulemd1"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.8.16-0.2.13.0.2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "python3-libmodulemd"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.13.0-2.el8_10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-92822",
+    "CVE-2026-92823",
+    "CVE-2026-92824"
+  ],
+  "related": [
+    "CVE-2026-92822",
+    "CVE-2026-92823",
+    "CVE-2026-92824"
+  ],
+  "published": "2026-11-30T00:00:00Z",
+  "modified": "2026-12-01T09:37:29Z",
+  "details": "C Library for manipulating module metadata files. See <https://github.com/fedora-modularity/libmodulemd/blob/master/README.md> for more details.  \n\nSecurity Fix(es):  \n\n  * libmodulemd: libmodulemd: out-of-bounds read when emitting rpm-map artifacts (CVE-2026-92824)\n  * libmodulemd: libmodulemd: missing decompressed-size limit when parsing compressed YAML (CVE-2026-92823)\n  * libmodulemd: libmodulemd: unbounded recursion when parsing nested xmd YAML (CVE-2026-92822)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:104763",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-92822",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-92823",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-92824",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2478495",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2478703",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2479002",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/8/ALSA-2026-104763.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

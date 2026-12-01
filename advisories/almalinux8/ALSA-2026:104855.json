@@ -1,0 +1,256 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:104855",
+  "summary": "Important: tomcat security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "tomcat"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:9.0.123-1.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "tomcat-admin-webapps"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:9.0.123-1.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "tomcat-docs-webapp"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:9.0.123-1.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "tomcat-el-3.0-api"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:9.0.123-1.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "tomcat-jsp-2.3-api"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:9.0.123-1.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "tomcat-lib"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:9.0.123-1.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "tomcat-servlet-4.0-api"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:9.0.123-1.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "tomcat-webapps"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:9.0.123-1.el8_10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-101296",
+    "CVE-2026-101356",
+    "CVE-2026-68763",
+    "CVE-2026-76183",
+    "CVE-2026-77791",
+    "CVE-2026-78383",
+    "CVE-2026-79677",
+    "CVE-2026-86350"
+  ],
+  "related": [
+    "CVE-2026-101296",
+    "CVE-2026-101356",
+    "CVE-2026-68763",
+    "CVE-2026-76183",
+    "CVE-2026-77791",
+    "CVE-2026-78383",
+    "CVE-2026-79677",
+    "CVE-2026-86350"
+  ],
+  "published": "2026-11-30T00:00:00Z",
+  "modified": "2026-12-01T09:47:03Z",
+  "details": "Apache Tomcat is a servlet container for the Java Servlet and JavaServer Pages (JSP) technologies.  \n\nSecurity Fix(es):  \n\n  * tomcat: Apache Tomcat: Denial of Service via HTTP/2 allocation leak (CVE-2026-68763)\n  * tomcat: Apache Tomcat: Authentication Bypass in WebSocket Endpoints (CVE-2026-76183)\n  * tomcat: Apache Tomcat: HTTP/2 request smuggling due to header mix-up (CVE-2026-86350)\n  * tomcat: Apache Tomcat: Denial of Service via busy wait during WebSocket close (CVE-2026-77791)\n  * tomcat: Apache Tomcat: Denial of Service via AJP request (CVE-2026-78383)\n  * tomcat: Apache Tomcat: Denial of Service due to lost asynchronous WebSocket write timeouts (CVE-2026-79677)\n  * tomcat: tomcat: Information disclosure via incorrect object recycling in HTTP/2 processing (CVE-2026-101356)\n  * tomcat: tomcat: Authentication bypass via non-GSSAPI SASL in JNDI realm (CVE-2026-101296)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:104855",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-101296",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-101356",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-68763",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-76183",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-77791",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-78383",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-79677",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-86350",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2524166",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2539355",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2539370",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2539396",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2539486",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2539616",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2556186",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2556187",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/8/ALSA-2026-104855.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

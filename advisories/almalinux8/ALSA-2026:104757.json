@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:104757",
+  "summary": "Important: perl-Net-DNS security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "perl-Net-DNS"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.15-3.el8_10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-101340"
+  ],
+  "related": [
+    "CVE-2026-101340"
+  ],
+  "published": "2026-11-30T00:00:00Z",
+  "modified": "2026-12-01T09:39:29Z",
+  "details": "The perl-Net-DNS package contains a collection of Perl modules that act as a Domain Name System (DNS) resolver. It allows the programmer to perform DNS queries that are beyond the capabilities of the gethostbyname and gethostbyaddr routines.  \n\nSecurity Fix(es):  \n\n  * perl-Net-DNS: Query ID predictable from a short sequence of observations (CVE-2026-101340)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:104757",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-101340",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2579647",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/8/ALSA-2026-104757.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

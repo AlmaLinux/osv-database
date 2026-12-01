@@ -1,0 +1,283 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:104851",
+  "summary": "Important: kernel-rt security, bug fix, and enhancement update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "kernel-rt"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.18.0-553.191.1.rt7.532.el8_10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2025-68192",
+    "CVE-2026-63830",
+    "CVE-2026-64551",
+    "CVE-2026-68125",
+    "CVE-2026-68161",
+    "CVE-2026-72049",
+    "CVE-2026-72051",
+    "CVE-2026-72053",
+    "CVE-2026-72061",
+    "CVE-2026-72383",
+    "CVE-2026-72405",
+    "CVE-2026-74597",
+    "CVE-2026-89476",
+    "CVE-2026-89477",
+    "CVE-2026-89478",
+    "CVE-2026-89563",
+    "CVE-2026-89843",
+    "CVE-2026-89861",
+    "CVE-2026-90398",
+    "CVE-2026-98108",
+    "CVE-2026-98171",
+    "CVE-2026-98614",
+    "CVE-2026-99659",
+    "CVE-2026-99662"
+  ],
+  "related": [
+    "CVE-2025-68192",
+    "CVE-2026-63830",
+    "CVE-2026-64551",
+    "CVE-2026-68125",
+    "CVE-2026-68161",
+    "CVE-2026-72049",
+    "CVE-2026-72051",
+    "CVE-2026-72053",
+    "CVE-2026-72061",
+    "CVE-2026-72383",
+    "CVE-2026-72405",
+    "CVE-2026-74597",
+    "CVE-2026-89476",
+    "CVE-2026-89477",
+    "CVE-2026-89478",
+    "CVE-2026-89563",
+    "CVE-2026-89843",
+    "CVE-2026-89861",
+    "CVE-2026-90398",
+    "CVE-2026-98108",
+    "CVE-2026-98171",
+    "CVE-2026-98614",
+    "CVE-2026-99659",
+    "CVE-2026-99662"
+  ],
+  "published": "2026-11-30T00:00:00Z",
+  "modified": "2026-12-01T09:45:34Z",
+  "details": "The kernel-rt packages provide the Real Time Linux Kernel, which enables fine-tuning for systems with extremely high determinism requirements.  \n\nSecurity Fix(es):  \n\n  * kernel: net: usb: qmi_wwan: initialize MAC header offset in qmimux_rx_fixup (CVE-2025-68192)\n  * kernel: net: skmsg: preserve sg.copy across SG transforms (CVE-2026-63830)\n  * kernel: sctp: validate STALE_COOKIE cause length before reading staleness (CVE-2026-64551)\n  * kernel: sctp: close UDP tunnel sockets during netns teardown (CVE-2026-68161)\n  * kernel: mac802154: llsec: reject frames shorter than the authentication tag (CVE-2026-68125)\n  * kernel: net: ip6_tunnel: require CAP_NET_ADMIN in the device netns for changelink (CVE-2026-72051)\n  * kernel: net: sit: require CAP_NET_ADMIN in the device netns for changelink (CVE-2026-72061)\n  * kernel: sctp: fix addr_wq_timer race in sctp_free_addr_wq() (CVE-2026-72383)\n  * kernel: net: ipip: require CAP_NET_ADMIN in the device netns for changelink (CVE-2026-72053)\n  * kernel: ieee802154: admin-gate legacy LLSEC dump operations (CVE-2026-72049)\n  * kernel: net: udp_tunnel: prevent double queueing in udp_tunnel_nic_device_sync (CVE-2026-72405)\n  * kernel: ip6_tunnel: clear skb2->cb[] in ip6ip6_err() (CVE-2026-74597)\n  * kernel: sctp: fix stream->outcnt underflow on duplicate RECONF responses (CVE-2026-89476)\n  * kernel: sctp: fix NULL deref on untransmitted RECONF completion (CVE-2026-89477)\n  * kernel: ip6_tunnel: use skb_cow_head() in ip6_tnl_xmit() (CVE-2026-89563)\n  * kernel: sctp: drop a chunk if its transport was removed (CVE-2026-89478)\n  * kernel: scsi: qla2xxx: Zero-init bsg stack buffers to avoid info leak (CVE-2026-89843)\n  * kernel: scsi: qla2xxx: Hold vport reference in qla24xx_report_id_acquisition() (CVE-2026-89861)\n  * kernel: wifi: ath11k: fix stride mismatch in mac_phy_caps_parse() (CVE-2026-90398)\n  * kernel: Bluetooth: L2CAP: fix chan mode for LE_CONN_REQ + EXT_FLOWCTL pchan (CVE-2026-98108)\n  * kernel: kernel: Use-after-free in SMB client via malformed compound encrypted frames (CVE-2026-98171)\n  * kernel: sctp: avoid livelock while updating retransmit path (CVE-2026-98614)\n  * kernel: kernel: Memory corruption via integer truncation during TLB range flushing (CVE-2026-99659)\n  * kernel: kernel: Out-of-bounds write in GUP-fast via zero page count (CVE-2026-99662)\n\n\nBug Fix(es) and Enhancement(s):  \n\n  * [AlmaLinux10] kvm fixes for 2026-11-09 [rhel-8.10.z] (JIRA:RHEL-303819)\n  * Backport CVEs from v7.3 [rhel-8.10.z] (JIRA:RHEL-306458)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:104851",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2025-68192",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-63830",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-64551",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-68125",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-68161",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-72049",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-72051",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-72053",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-72061",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-72383",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-72405",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-74597",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-89476",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-89477",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-89478",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-89563",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-89843",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-89861",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-90398",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-98108",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-98171",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-98614",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-99659",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-99662",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2422665",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2502261",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2507746",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2513179",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2513197",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2516272",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2516321",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2516354",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2516430",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2516561",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2516694",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2521409",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2532035",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2532238",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2532305",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2532439",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2535348",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2535366",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2536143",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2541364",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2546368",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2554974",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2577577",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2577583",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/8/ALSA-2026-104851.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

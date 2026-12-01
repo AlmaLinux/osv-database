@@ -157,15 +157,27 @@
     }
   ],
   "upstream": [
+    "CVE-2026-15310",
+    "CVE-2026-15806",
+    "CVE-2026-17084",
     "CVE-2026-19445",
-    "CVE-2026-19553"
+    "CVE-2026-19553",
+    "CVE-2026-19672",
+    "CVE-2026-82049",
+    "CVE-2026-87910"
   ],
   "related": [
+    "CVE-2026-15310",
+    "CVE-2026-15806",
+    "CVE-2026-17084",
     "CVE-2026-19445",
-    "CVE-2026-19553"
+    "CVE-2026-19553",
+    "CVE-2026-19672",
+    "CVE-2026-82049",
+    "CVE-2026-87910"
   ],
   "published": "2026-10-06T00:00:00Z",
-  "modified": "2026-10-07T08:57:08Z",
+  "modified": "2026-11-30T23:18:20Z",
   "details": "Python is an interpreted, interactive, object-oriented programming language, which includes modules, classes, exceptions, very high level dynamic data types and dynamic typing. Python supports interfaces to many system calls and libraries, as well as to various windowing systems.  \n\nSecurity Fix(es):  \n\n  * python: python: Certificate verification bypass via missing server_hostname validation in SSLContext.wrap_bio() (CVE-2026-19553)\n  * python: Use-after-free of a server-side SSLContext when sni_callback switches contexts (CVE-2026-19445)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
   "references": [
     {
@@ -191,6 +203,30 @@
     {
       "url": "https://errata.almalinux.org/8/ALSA-2026-77028.html",
       "type": "ADVISORY"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-15310.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-15806.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-17084.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-19672.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-82049.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-87910.html",
+      "type": "REPORT"
     }
   ]
 }

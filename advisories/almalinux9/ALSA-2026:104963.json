@@ -1,0 +1,256 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:104963",
+  "summary": "Important: xorg-x11-server security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "xorg-x11-server-Xdmx"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.20.11-39.el9_9.3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "xorg-x11-server-Xephyr"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.20.11-39.el9_9.3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "xorg-x11-server-Xnest"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.20.11-39.el9_9.3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "xorg-x11-server-Xorg"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.20.11-39.el9_9.3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "xorg-x11-server-Xvfb"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.20.11-39.el9_9.3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "xorg-x11-server-common"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.20.11-39.el9_9.3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "xorg-x11-server-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.20.11-39.el9_9.3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "xorg-x11-server-source"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.20.11-39.el9_9.3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-109091",
+    "CVE-2026-109092",
+    "CVE-2026-109093",
+    "CVE-2026-109094",
+    "CVE-2026-109095",
+    "CVE-2026-109096",
+    "CVE-2026-109903",
+    "CVE-2026-109904"
+  ],
+  "related": [
+    "CVE-2026-109091",
+    "CVE-2026-109092",
+    "CVE-2026-109093",
+    "CVE-2026-109094",
+    "CVE-2026-109095",
+    "CVE-2026-109096",
+    "CVE-2026-109903",
+    "CVE-2026-109904"
+  ],
+  "published": "2026-11-30T00:00:00Z",
+  "modified": "2026-12-01T09:55:51Z",
+  "details": "X.Org is an open-source implementation of the X Window System. It provides the basic low-level functionality that full-fledged graphical user interfaces are designed upon.  \n\nSecurity Fix(es):  \n\n  * xorg: glamor: prevent overflow in Xv image size (CVE-2026-109095)\n  * xorg: X.Org Server XvShmPutImage Shared-Memory Bounds Overflow (CVE-2026-109092)\n  * xorg: X.Org Server EDID DS_RANGES Out-Of-Bounds Write (CVE-2026-109091)\n  * xorg: X.Org Server XRes QueryResourceBytes Swap Path Size Overflow (CVE-2026-109094)\n  * xorg: X.Org Server XTestFakeInput Valuator Stack Out-Of-Bounds Write (CVE-2026-109093)\n  * xorg: X.Org Server XRes QueryClientIds Request Size Overflow (CVE-2026-109904)\n  * xorg: X.Org Server XvPutImage Negative Image Size Length Bypass (CVE-2026-109096)\n  * xorg: X.Org Server XvQueryImageAttributes Negative Size Reply (CVE-2026-109903)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:104963",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109091",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109092",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109093",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109094",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109095",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109096",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109903",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109904",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2566834",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2568085",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2568089",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2568090",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2568093",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2568094",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2568096",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2568101",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/9/ALSA-2026-104963.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

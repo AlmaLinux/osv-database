@@ -1,0 +1,198 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:104740",
+  "summary": "Important: nodejs22 security, bug fix, and enhancement update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "nodejs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:22.23.5-1.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "nodejs-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:22.23.5-1.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "nodejs-docs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:22.23.5-1.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "nodejs-full-i18n"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:22.23.5-1.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "nodejs-libs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:22.23.5-1.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "nodejs-npm"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:10.9.9-1.22.23.5.1.el10_3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-116592",
+    "CVE-2026-118773",
+    "CVE-2026-123864",
+    "CVE-2026-123865",
+    "CVE-2026-123866",
+    "CVE-2026-123872"
+  ],
+  "related": [
+    "CVE-2026-116592",
+    "CVE-2026-118773",
+    "CVE-2026-123864",
+    "CVE-2026-123865",
+    "CVE-2026-123866",
+    "CVE-2026-123872"
+  ],
+  "published": "2026-11-30T00:00:00Z",
+  "modified": "2026-12-01T10:00:22Z",
+  "details": "Node.js is a platform built on Chrome's JavaScript runtime \\ for easily building fast, scalable network applications. \\ Node.js uses an event-driven, non-blocking I/O model that \\ makes it lightweight and efficient, perfect for data-intensive \\ real-time applications that run across distributed devices.  \n\nSecurity Fix(es):  \n\n  * glob: glob: Denial of Service (DoS) via incomplete traversal cancellation (CVE-2026-118773)\n  * undici: undici: Cache poisoning via intermediate redirect hops (CVE-2026-116592)\n  * nodejs: Node.js: Denial of service via HTTP/2 session resource leak during shutdown (CVE-2026-123865)\n  * nodejs: nodejs: Information disclosure via HTTPS parser re-entrancy (CVE-2026-123864)\n  * nodejs: Node.js: Information disclosure via use-after-free during HTTP/2 stream teardown (CVE-2026-123866)\n  * nodejs: Node.js: Client certificate authentication bypass via TLS renegotiation (CVE-2026-123872)\n\n\nBug Fix(es) and Enhancement(s):  \n\n  * nodejs22: Rebase to Node.js 22.23.5 release [rhel-10.3.z] (JIRA:RHEL-305744)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:104740",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-116592",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-118773",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-123864",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-123865",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-123866",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-123872",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2563653",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2568222",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2571831",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2571836",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2571844",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2571847",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/10/ALSA-2026-104740.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

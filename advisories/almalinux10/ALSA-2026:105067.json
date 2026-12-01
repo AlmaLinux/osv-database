@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:105067",
+  "summary": "Important: nodejs26 security, bug fix, and enhancement update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "nodejs26"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:26.13.1-1.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "nodejs26-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:26.13.1-1.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "nodejs26-docs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:26.13.1-1.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "nodejs26-full-i18n"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:26.13.1-1.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "nodejs26-libs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:26.13.1-1.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "nodejs26-npm"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:11.20.0-1.26.13.1.1.el10_3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-116592",
+    "CVE-2026-123863",
+    "CVE-2026-123864",
+    "CVE-2026-123865",
+    "CVE-2026-123866",
+    "CVE-2026-123872",
+    "CVE-2026-123874",
+    "CVE-2026-126051"
+  ],
+  "related": [
+    "CVE-2026-116592",
+    "CVE-2026-123863",
+    "CVE-2026-123864",
+    "CVE-2026-123865",
+    "CVE-2026-123866",
+    "CVE-2026-123872",
+    "CVE-2026-123874",
+    "CVE-2026-126051"
+  ],
+  "published": "2026-11-30T00:00:00Z",
+  "modified": "2026-12-01T10:04:19Z",
+  "details": "Node.js is a platform built on Chrome's JavaScript runtime for easily building fast, scalable network applications. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient, perfect for data-intensive real-time applications that run across distributed devices.  \n\nSecurity Fix(es):  \n\n  * undici: undici: Cache poisoning via intermediate redirect hops (CVE-2026-116592)\n  * nodejs: Node.js: Denial of service via HTTP/2 session resource leak during shutdown (CVE-2026-123865)\n  * nodejs: nodejs: Information disclosure via HTTPS parser re-entrancy (CVE-2026-123864)\n  * nodejs: Node.js: Denial of Service via improper HTTP/2 session teardown (CVE-2026-123863)\n  * nodejs: Node.js: Information disclosure via use-after-free during HTTP/2 stream teardown (CVE-2026-123866)\n  * nodejs: Node.js: Client certificate authentication bypass via TLS renegotiation (CVE-2026-123872)\n  * nodejs: nodejs: Denial of Service via HTTP/2 use-after-free (CVE-2026-123874)\n  * nodejs: nodejs: Denial of service via premature socket closure during TLS handshake (CVE-2026-126051)\n\n\nBug Fix(es) and Enhancement(s):  \n\n  * nodejs26: Rebase to the latest Node.js 26 release [rhel-10.3.z] (JIRA:RHEL-305343)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:105067",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-116592",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-123863",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-123864",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-123865",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-123866",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-123872",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-123874",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-126051",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2568222",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2571831",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2571836",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2571842",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2571844",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2571847",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2571849",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2571861",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/10/ALSA-2026-105067.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

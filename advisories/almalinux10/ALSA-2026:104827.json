@@ -1,0 +1,226 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:104827",
+  "summary": "Important: tomcat security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "tomcat"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:10.1.61-1.el10_3.alma.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "tomcat-admin-webapps"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:10.1.61-1.el10_3.alma.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "tomcat-docs-webapp"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:10.1.61-1.el10_3.alma.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "tomcat-el-5.0-api"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:10.1.61-1.el10_3.alma.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "tomcat-jsp-3.1-api"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:10.1.61-1.el10_3.alma.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "tomcat-lib"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:10.1.61-1.el10_3.alma.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "tomcat-servlet-6.0-api"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:10.1.61-1.el10_3.alma.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "tomcat-webapps"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:10.1.61-1.el10_3.alma.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-76183",
+    "CVE-2026-77791",
+    "CVE-2026-78383",
+    "CVE-2026-79677",
+    "CVE-2026-86350"
+  ],
+  "related": [
+    "CVE-2026-76183",
+    "CVE-2026-77791",
+    "CVE-2026-78383",
+    "CVE-2026-79677",
+    "CVE-2026-86350"
+  ],
+  "published": "2026-11-30T00:00:00Z",
+  "modified": "2026-12-01T10:02:38Z",
+  "details": "Apache Tomcat is a servlet container for the Java Servlet and JavaServer Pages (JSP) technologies.  \n\nSecurity Fix(es):  \n\n  * tomcat: Apache Tomcat: Authentication Bypass in WebSocket Endpoints (CVE-2026-76183)\n  * tomcat: Apache Tomcat: HTTP/2 request smuggling due to header mix-up (CVE-2026-86350)\n  * tomcat: Apache Tomcat: Denial of Service via busy wait during WebSocket close (CVE-2026-77791)\n  * tomcat: Apache Tomcat: Denial of Service via AJP request (CVE-2026-78383)\n  * tomcat: Apache Tomcat: Denial of Service due to lost asynchronous WebSocket write timeouts (CVE-2026-79677)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:104827",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-76183",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-77791",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-78383",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-79677",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-86350",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2539355",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2539370",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2539396",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2539486",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2539616",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/10/ALSA-2026-104827.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:104770",
+  "summary": "Important: json-glib security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "json-glib"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.8.0-6.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "json-glib-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.8.0-6.el10_3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-120194"
+  ],
+  "related": [
+    "CVE-2026-120194"
+  ],
+  "published": "2026-11-30T00:00:00Z",
+  "modified": "2026-12-01T14:33:01Z",
+  "details": "json-glib is a library providing serialization and deserialization support for the JavaScript Object Notation (JSON) format.  \n\nSecurity Fix(es):  \n\n  * json-glib: json-glib: infinite loop in json_path_query() with negative JSONPath slice step (CVE-2026-120194)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:104770",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-120194",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2564418",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/10/ALSA-2026-104770.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:106119",
+  "summary": "Moderate: libmodulemd security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "libmodulemd"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.15.0-13.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "libmodulemd-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.15.0-13.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "python3-libmodulemd"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.15.0-13.el10_3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-92822",
+    "CVE-2026-92823",
+    "CVE-2026-92824"
+  ],
+  "related": [
+    "CVE-2026-92822",
+    "CVE-2026-92823",
+    "CVE-2026-92824"
+  ],
+  "published": "2026-12-01T00:00:00Z",
+  "modified": "2026-12-02T08:39:38Z",
+  "details": "C library for manipulating module metadata files. See <https://github.com/fedora-modularity/libmodulemd/blob/main/README.md> for more details.  \n\nSecurity Fix(es):  \n\n  * libmodulemd: libmodulemd: out-of-bounds read when emitting rpm-map artifacts (CVE-2026-92824)\n  * libmodulemd: libmodulemd: missing decompressed-size limit when parsing compressed YAML (CVE-2026-92823)\n  * libmodulemd: libmodulemd: unbounded recursion when parsing nested xmd YAML (CVE-2026-92822)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:106119",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-92822",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-92823",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-92824",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2478495",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2478703",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2479002",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/10/ALSA-2026-106119.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

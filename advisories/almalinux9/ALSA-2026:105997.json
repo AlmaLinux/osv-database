@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:105997",
+  "summary": "Important: libfontenc security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "libfontenc-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.1.3-17.el9_9.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-109908"
+  ],
+  "related": [
+    "CVE-2026-109908"
+  ],
+  "published": "2026-12-01T00:00:00Z",
+  "modified": "2026-12-02T08:47:07Z",
+  "details": "X.Org X11 libfontenc runtime library  \n\nSecurity Fix(es):  \n\n  * libfontenc: libfontenc File Parsing Validation Failure (CVE-2026-109908)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:105997",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109908",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2572341",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/9/ALSA-2026-105997.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

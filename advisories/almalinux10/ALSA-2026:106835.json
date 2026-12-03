@@ -1,0 +1,198 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:106835",
+  "summary": "Important: freerdp security, bug fix, and enhancement update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "freerdp"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2:3.33.1-1.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "freerdp-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2:3.33.1-1.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "freerdp-libs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2:3.33.1-1.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "freerdp-server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2:3.33.1-1.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "libwinpr"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2:3.33.1-1.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "libwinpr-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2:3.33.1-1.el10_3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-137452",
+    "CVE-2026-137455",
+    "CVE-2026-137456",
+    "CVE-2026-137457",
+    "CVE-2026-137459",
+    "CVE-2026-137460"
+  ],
+  "related": [
+    "CVE-2026-137452",
+    "CVE-2026-137455",
+    "CVE-2026-137456",
+    "CVE-2026-137457",
+    "CVE-2026-137459",
+    "CVE-2026-137460"
+  ],
+  "published": "2026-12-02T00:00:00Z",
+  "modified": "2026-12-03T09:08:47Z",
+  "details": "FreeRDP is a free implementation of the Remote Desktop Protocol (RDP), released under the Apache license. The xfreerdp client can connect to RDP servers such as Microsoft Windows machines, xrdp, and VirtualBox.  \n\nSecurity Fix(es):  \n\n  * freerdp: freerdp: Denial of Service via race condition in asynchronous device redirection (CVE-2026-137452)\n  * freerdp: freerdp: Denial of Service via invalid free in RD Gateway client (CVE-2026-137460)\n  * freerdp: freerdp: Unauthenticated input injection via fast-path input handlers (CVE-2026-137457)\n  * freerdp: FreeRDP: Denial of Service via unbounded resource consumption in the Progressive codec (CVE-2026-137459)\n  * freerdp: freerdp: Arbitrary code execution via drawing bounds integer overflow (CVE-2026-137456)\n  * freerdp: freerdp: Denial of Service via premature data packets in proxy (CVE-2026-137455)\n\n\nBug Fix(es) and Enhancement(s):  \n\n  * Rebase FreeRDP to 3.33.1 or newer [rhel-10.3.z] (JIRA:RHEL-298831)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:106835",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-137452",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-137455",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-137456",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-137457",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-137459",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-137460",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2585064",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2585082",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2585103",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2585113",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2585150",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2585162",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/10/ALSA-2026-106835.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

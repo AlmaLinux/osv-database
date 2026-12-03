@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:107541",
+  "summary": "Important: haproxy security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "haproxy"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.8.14-4.el9_9.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-110354",
+    "CVE-2026-55203",
+    "CVE-2026-55204"
+  ],
+  "related": [
+    "CVE-2026-110354",
+    "CVE-2026-55203",
+    "CVE-2026-55204"
+  ],
+  "published": "2026-12-03T00:00:00Z",
+  "modified": "2026-12-03T11:13:49Z",
+  "details": "The haproxy packages provide a reliable, high-performance network load balancer for TCP and HTTP-based applications.  \n\nSecurity Fix(es):  \n\n  * haproxy: HAProxy: Denial of Service via HPACK dynamic table insertions (BZ#2490518)\n  * haproxy: HAProxy: Response smuggling due to integer overflow in FastCGI record length handling (BZ#2490522)\n  * haproxy: haproxy: Denial of Service via specially crafted HTTP/1.1 chunked request (BZ#2558749)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:107541",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-110354",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-55203",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-55204",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2490518",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2490522",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2558749",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/9/ALSA-2026-107541.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

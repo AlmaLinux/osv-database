@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:107906",
+  "summary": "Important: perl-HTTP-Date security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "perl-HTTP-Date"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.05-7.el9_9.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-14741"
+  ],
+  "related": [
+    "CVE-2026-14741"
+  ],
+  "published": "2026-12-03T00:00:00Z",
+  "modified": "2026-12-04T08:37:17Z",
+  "details": "This module provides functions that deal the date formats used by the HTTP protocol (and then some more). Only the first two functions, time2str() and str2time(), are exported by default.  \n\nSecurity Fix(es):  \n\n  * [HTTP::Date](HTTP::Date): [HTTP::Date](HTTP::Date): Denial of Service via crafted HTTP date headers (CVE-2026-14741)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:107906",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-14741",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2501782",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/9/ALSA-2026-107906.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

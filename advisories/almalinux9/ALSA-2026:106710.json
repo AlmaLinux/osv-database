@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:106710",
+  "summary": "Moderate: clevis security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "clevis"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "24-1.el9_9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "clevis-dracut"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "24-1.el9_9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "clevis-luks"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "24-1.el9_9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "clevis-pin-pkcs11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "24-1.el9_9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "clevis-systemd"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "24-1.el9_9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "clevis-udisks2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "24-1.el9_9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-109968",
+    "CVE-2026-109969",
+    "CVE-2026-109970",
+    "CVE-2026-109971",
+    "CVE-2026-109976"
+  ],
+  "related": [
+    "CVE-2026-109968",
+    "CVE-2026-109969",
+    "CVE-2026-109970",
+    "CVE-2026-109971",
+    "CVE-2026-109976"
+  ],
+  "published": "2026-12-02T00:00:00Z",
+  "modified": "2026-12-04T08:38:55Z",
+  "details": "Clevis is a pluggable framework for automated decryption. It can be used to provide automated decryption of data or even automated unlocking of LUKS volumes. The clevis packages provide the client side of the Network Bound Disk Encryption (NBDE) project.  \n\nSecurity Fix(es):  \n\n  * clevis: clevis: PKCS#11 LUKS passphrase logged in plaintext to world-readable file (CVE-2026-109968)\n  * clevis: clevis: no authentication on PKCS#11 AF_UNIX sockets allows key injection under permissive umask (CVE-2026-109969)\n  * clevis: clevis: PKCS#11 token PIN written to world-readable file (CVE-2026-109970)\n  * clevis: clevis: PKCS#11 token PIN exposed on command line via pkcs11-tool (CVE-2026-109971)\n  * clevis: clevis: integer underflow in PKCS#11 data socket handler crashes daemon on unbound client connection (CVE-2026-109976)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:106710",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109968",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109969",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109970",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109971",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109976",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2462394",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550361",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550362",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550363",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550375",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/9/ALSA-2026-106710.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

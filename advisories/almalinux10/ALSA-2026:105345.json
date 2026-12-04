@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:105345",
+  "summary": "Critical: 389-ds-base security, bug fix, and enhancement update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "389-ds-base"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.3.0-6.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "389-ds-base-bdb"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.3.0-6.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "389-ds-base-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.3.0-6.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "389-ds-base-libs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.3.0-6.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "389-ds-base-snmp"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.3.0-6.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "python3-lib389"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.3.0-6.el10_3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-115422",
+    "CVE-2026-118469",
+    "CVE-2026-118472",
+    "CVE-2026-118474",
+    "CVE-2026-119584",
+    "CVE-2026-86344",
+    "CVE-2026-86345"
+  ],
+  "related": [
+    "CVE-2026-115422",
+    "CVE-2026-118469",
+    "CVE-2026-118472",
+    "CVE-2026-118474",
+    "CVE-2026-119584",
+    "CVE-2026-86344",
+    "CVE-2026-86345"
+  ],
+  "published": "2026-11-30T00:00:00Z",
+  "modified": "2026-12-04T08:40:34Z",
+  "details": "389 Directory Server is an LDAP version 3 (LDAPv3) compliant server. The base packages include the Lightweight Directory Access Protocol (LDAP) server and command-line utilities for server administration.  \n\nSecurity Fix(es):  \n\n  * 389-ds-base: 389-ds-base: unauthenticated worker-thread-pool exhaustion via completed-operation-then-incomplete-PDU connection requeue (CVE-2026-86344)\n  * 389-ds-base: 389-ds-base: StartTLS plaintext-buffer retention allows on-path attacker to forge an LDAP client's authentication result (CVE-2026-86345)\n  * 389-ds-base: 389-ds-base: VLV response metadata exposes protected LDAP attribute values (CVE-2026-115422)\n  * 389-ds-base: 389-ds-base: Simple Paged Results control estimate discloses access-controlled and out-of-scope entry counts (CVE-2026-118474)\n  * 389-ds-base: 389-ds-base: VLV byIndex request with negative beforeCount triggers integer underflow and oversized memory allocation (CVE-2026-118469)\n  * 389-ds-base: 389-ds-base: VLV byValue request with incompatible sort ordering rule triggers NULL pointer dereference (CVE-2026-118472)\n  * 389-ds-base: 389-ds-base: memory leaks in get_substring_filter() substring-filter parsing lead to unauthenticated remote denial of service (CVE-2026-119584)\n\n\nBug Fix(es) and Enhancement(s):  \n\n  * dsEntryDN is being updated when nsslapd-return-original-entrydn is set to off [rhel-10.3.z] (JIRA:RHEL-267292)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:105345",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-115422",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-118469",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-118472",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-118474",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-119584",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-86344",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-86345",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2529329",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2529332",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2558786",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2561926",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2561927",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2561928",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2563919",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/10/ALSA-2026-105345.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

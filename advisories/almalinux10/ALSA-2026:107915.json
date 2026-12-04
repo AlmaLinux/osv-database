@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:107915",
+  "summary": "Important: postgresql-odbc security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "postgresql-odbc"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "18.00.0006-1.el10_3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-120057",
+    "CVE-2026-120058",
+    "CVE-2026-120061",
+    "CVE-2026-120062",
+    "CVE-2026-120064",
+    "CVE-2026-120065"
+  ],
+  "related": [
+    "CVE-2026-120057",
+    "CVE-2026-120058",
+    "CVE-2026-120061",
+    "CVE-2026-120062",
+    "CVE-2026-120064",
+    "CVE-2026-120065"
+  ],
+  "published": "2026-12-03T00:00:00Z",
+  "modified": "2026-12-04T08:43:53Z",
+  "details": "This package includes the driver needed for applications to access a PostgreSQL system via ODBC (Open Database Connectivity).  \n\nSecurity Fix(es):  \n\n  * postgresql-odbc: postgresql-odbc: SQL injection via unescaped column names in updatable cursors (CVE-2026-120065)\n  * postgresql-odbc: postgresql-odbc: arbitrary code execution via buffer overflow in large-object read (CVE-2026-120057)\n  * postgresql-odbc: postgresql-odbc: Memory corruption via malformed SQL escape sequences (CVE-2026-120061)\n  * psqlodbc: psqlodbc: Arbitrary code execution via unvalidated column and row indexes (CVE-2026-120064)\n  * postgresql-odbc: postgresql-odbc: arbitrary SQL execution via unescaped input in SQLSpecialColumns (CVE-2026-120062)\n  * postgresql-odbc: postgresql-odbc: Arbitrary code execution via heap buffer overflow during cursor fetch (CVE-2026-120058)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:107915",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-120057",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-120058",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-120061",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-120062",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-120064",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-120065",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2565352",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2565355",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2565361",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2565362",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2565363",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2565364",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/10/ALSA-2026-107915.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

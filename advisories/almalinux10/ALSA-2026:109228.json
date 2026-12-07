@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:109228",
+  "summary": "Important: haproxy security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "haproxy"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.0.5-7.el10_3.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-55203",
+    "CVE-2026-55204"
+  ],
+  "related": [
+    "CVE-2026-55203",
+    "CVE-2026-55204"
+  ],
+  "published": "2026-12-07T00:00:00Z",
+  "modified": "2026-12-07T09:26:58Z",
+  "details": "The haproxy packages provide a reliable, high-performance network load balancer for TCP and HTTP-based applications.  \n\nSecurity Fix(es):  \n\n  * haproxy: HAProxy: Denial of Service via HPACK dynamic table insertions (CVE-2026-55204)\n  * haproxy: HAProxy: Response smuggling due to integer overflow in FastCGI record length handling (CVE-2026-55203)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:109228",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-55203",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-55204",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2490518",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2490522",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/10/ALSA-2026-109228.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

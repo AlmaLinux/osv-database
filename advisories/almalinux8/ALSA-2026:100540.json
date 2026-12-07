@@ -1,0 +1,1821 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:100540",
+  "summary": "Important: thunderbird security, bug fix, and enhancement update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "thunderbird"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "153.6.0-1.el8_10.alma.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-100801",
+    "CVE-2026-109704",
+    "CVE-2026-109705",
+    "CVE-2026-109706",
+    "CVE-2026-109707",
+    "CVE-2026-109708",
+    "CVE-2026-109709",
+    "CVE-2026-109710",
+    "CVE-2026-109711",
+    "CVE-2026-109712",
+    "CVE-2026-109713",
+    "CVE-2026-109715",
+    "CVE-2026-109716",
+    "CVE-2026-109717",
+    "CVE-2026-109718",
+    "CVE-2026-109719",
+    "CVE-2026-109720",
+    "CVE-2026-109721",
+    "CVE-2026-109722",
+    "CVE-2026-109723",
+    "CVE-2026-109724",
+    "CVE-2026-109725",
+    "CVE-2026-109726",
+    "CVE-2026-109727",
+    "CVE-2026-109728",
+    "CVE-2026-109729",
+    "CVE-2026-109730",
+    "CVE-2026-109731",
+    "CVE-2026-109732",
+    "CVE-2026-109733",
+    "CVE-2026-109734",
+    "CVE-2026-109736",
+    "CVE-2026-109737",
+    "CVE-2026-109738",
+    "CVE-2026-109740",
+    "CVE-2026-109741",
+    "CVE-2026-109742",
+    "CVE-2026-109743",
+    "CVE-2026-109744",
+    "CVE-2026-109745",
+    "CVE-2026-109751",
+    "CVE-2026-109752",
+    "CVE-2026-109753",
+    "CVE-2026-109754",
+    "CVE-2026-109756",
+    "CVE-2026-109757",
+    "CVE-2026-109759",
+    "CVE-2026-109760",
+    "CVE-2026-109762",
+    "CVE-2026-109763",
+    "CVE-2026-109764",
+    "CVE-2026-109765",
+    "CVE-2026-109766",
+    "CVE-2026-109767",
+    "CVE-2026-109770",
+    "CVE-2026-109775",
+    "CVE-2026-109776",
+    "CVE-2026-109777",
+    "CVE-2026-109778",
+    "CVE-2026-109781",
+    "CVE-2026-109782",
+    "CVE-2026-109783",
+    "CVE-2026-110247",
+    "CVE-2026-113869",
+    "CVE-2026-117860",
+    "CVE-2026-117861",
+    "CVE-2026-117862",
+    "CVE-2026-117863",
+    "CVE-2026-117864",
+    "CVE-2026-117865",
+    "CVE-2026-117866",
+    "CVE-2026-117867",
+    "CVE-2026-117868",
+    "CVE-2026-117869",
+    "CVE-2026-117870",
+    "CVE-2026-117871",
+    "CVE-2026-117872",
+    "CVE-2026-117873",
+    "CVE-2026-117874",
+    "CVE-2026-117875",
+    "CVE-2026-117876",
+    "CVE-2026-117877",
+    "CVE-2026-117878",
+    "CVE-2026-117879",
+    "CVE-2026-117880",
+    "CVE-2026-117881",
+    "CVE-2026-117882",
+    "CVE-2026-117883",
+    "CVE-2026-117884",
+    "CVE-2026-117885",
+    "CVE-2026-117886",
+    "CVE-2026-117887",
+    "CVE-2026-117888",
+    "CVE-2026-117889",
+    "CVE-2026-117890",
+    "CVE-2026-117891",
+    "CVE-2026-117892",
+    "CVE-2026-117893",
+    "CVE-2026-117894",
+    "CVE-2026-117895",
+    "CVE-2026-117896",
+    "CVE-2026-117897",
+    "CVE-2026-117898",
+    "CVE-2026-117899",
+    "CVE-2026-117900",
+    "CVE-2026-117901",
+    "CVE-2026-117902",
+    "CVE-2026-117903",
+    "CVE-2026-117904",
+    "CVE-2026-117905",
+    "CVE-2026-117906",
+    "CVE-2026-117907",
+    "CVE-2026-117908",
+    "CVE-2026-117909",
+    "CVE-2026-117910",
+    "CVE-2026-117911",
+    "CVE-2026-117912",
+    "CVE-2026-117913",
+    "CVE-2026-117914",
+    "CVE-2026-117915",
+    "CVE-2026-117916",
+    "CVE-2026-117917",
+    "CVE-2026-117918",
+    "CVE-2026-117919",
+    "CVE-2026-117920",
+    "CVE-2026-117921",
+    "CVE-2026-117922",
+    "CVE-2026-117923",
+    "CVE-2026-117924",
+    "CVE-2026-117925",
+    "CVE-2026-117926",
+    "CVE-2026-117927",
+    "CVE-2026-117928",
+    "CVE-2026-117929",
+    "CVE-2026-117930",
+    "CVE-2026-117931",
+    "CVE-2026-117932",
+    "CVE-2026-117933",
+    "CVE-2026-117934",
+    "CVE-2026-117935",
+    "CVE-2026-117936",
+    "CVE-2026-117937",
+    "CVE-2026-117938",
+    "CVE-2026-117939",
+    "CVE-2026-117940",
+    "CVE-2026-117941",
+    "CVE-2026-117942",
+    "CVE-2026-117943",
+    "CVE-2026-117944",
+    "CVE-2026-117945",
+    "CVE-2026-117946",
+    "CVE-2026-117947",
+    "CVE-2026-117948",
+    "CVE-2026-117949",
+    "CVE-2026-117950",
+    "CVE-2026-117951",
+    "CVE-2026-117952",
+    "CVE-2026-117953",
+    "CVE-2026-117954",
+    "CVE-2026-117955",
+    "CVE-2026-117956",
+    "CVE-2026-117957",
+    "CVE-2026-117958",
+    "CVE-2026-117959",
+    "CVE-2026-117960",
+    "CVE-2026-117961",
+    "CVE-2026-117962",
+    "CVE-2026-117963",
+    "CVE-2026-117964",
+    "CVE-2026-117965",
+    "CVE-2026-117966",
+    "CVE-2026-117967",
+    "CVE-2026-117968",
+    "CVE-2026-117969",
+    "CVE-2026-117970",
+    "CVE-2026-117971",
+    "CVE-2026-117972",
+    "CVE-2026-117973",
+    "CVE-2026-117974",
+    "CVE-2026-117975",
+    "CVE-2026-117976",
+    "CVE-2026-117977",
+    "CVE-2026-117978",
+    "CVE-2026-117979",
+    "CVE-2026-117980",
+    "CVE-2026-117981",
+    "CVE-2026-117982",
+    "CVE-2026-117983",
+    "CVE-2026-117984",
+    "CVE-2026-117985",
+    "CVE-2026-117986",
+    "CVE-2026-117987",
+    "CVE-2026-117988",
+    "CVE-2026-117989",
+    "CVE-2026-117990",
+    "CVE-2026-117991",
+    "CVE-2026-117992",
+    "CVE-2026-117993",
+    "CVE-2026-117994",
+    "CVE-2026-117995",
+    "CVE-2026-117996",
+    "CVE-2026-117997",
+    "CVE-2026-117998",
+    "CVE-2026-117999",
+    "CVE-2026-118000",
+    "CVE-2026-118002",
+    "CVE-2026-118003",
+    "CVE-2026-118004",
+    "CVE-2026-118174",
+    "CVE-2026-118175",
+    "CVE-2026-118176",
+    "CVE-2026-118177",
+    "CVE-2026-118178",
+    "CVE-2026-118179",
+    "CVE-2026-118180",
+    "CVE-2026-45186",
+    "CVE-2026-93990"
+  ],
+  "related": [
+    "CVE-2026-100801",
+    "CVE-2026-109704",
+    "CVE-2026-109705",
+    "CVE-2026-109706",
+    "CVE-2026-109707",
+    "CVE-2026-109708",
+    "CVE-2026-109709",
+    "CVE-2026-109710",
+    "CVE-2026-109711",
+    "CVE-2026-109712",
+    "CVE-2026-109713",
+    "CVE-2026-109715",
+    "CVE-2026-109716",
+    "CVE-2026-109717",
+    "CVE-2026-109718",
+    "CVE-2026-109719",
+    "CVE-2026-109720",
+    "CVE-2026-109721",
+    "CVE-2026-109722",
+    "CVE-2026-109723",
+    "CVE-2026-109724",
+    "CVE-2026-109725",
+    "CVE-2026-109726",
+    "CVE-2026-109727",
+    "CVE-2026-109728",
+    "CVE-2026-109729",
+    "CVE-2026-109730",
+    "CVE-2026-109731",
+    "CVE-2026-109732",
+    "CVE-2026-109733",
+    "CVE-2026-109734",
+    "CVE-2026-109736",
+    "CVE-2026-109737",
+    "CVE-2026-109738",
+    "CVE-2026-109740",
+    "CVE-2026-109741",
+    "CVE-2026-109742",
+    "CVE-2026-109743",
+    "CVE-2026-109744",
+    "CVE-2026-109745",
+    "CVE-2026-109751",
+    "CVE-2026-109752",
+    "CVE-2026-109753",
+    "CVE-2026-109754",
+    "CVE-2026-109756",
+    "CVE-2026-109757",
+    "CVE-2026-109759",
+    "CVE-2026-109760",
+    "CVE-2026-109762",
+    "CVE-2026-109763",
+    "CVE-2026-109764",
+    "CVE-2026-109765",
+    "CVE-2026-109766",
+    "CVE-2026-109767",
+    "CVE-2026-109770",
+    "CVE-2026-109775",
+    "CVE-2026-109776",
+    "CVE-2026-109777",
+    "CVE-2026-109778",
+    "CVE-2026-109781",
+    "CVE-2026-109782",
+    "CVE-2026-109783",
+    "CVE-2026-110247",
+    "CVE-2026-113869",
+    "CVE-2026-117860",
+    "CVE-2026-117861",
+    "CVE-2026-117862",
+    "CVE-2026-117863",
+    "CVE-2026-117864",
+    "CVE-2026-117865",
+    "CVE-2026-117866",
+    "CVE-2026-117867",
+    "CVE-2026-117868",
+    "CVE-2026-117869",
+    "CVE-2026-117870",
+    "CVE-2026-117871",
+    "CVE-2026-117872",
+    "CVE-2026-117873",
+    "CVE-2026-117874",
+    "CVE-2026-117875",
+    "CVE-2026-117876",
+    "CVE-2026-117877",
+    "CVE-2026-117878",
+    "CVE-2026-117879",
+    "CVE-2026-117880",
+    "CVE-2026-117881",
+    "CVE-2026-117882",
+    "CVE-2026-117883",
+    "CVE-2026-117884",
+    "CVE-2026-117885",
+    "CVE-2026-117886",
+    "CVE-2026-117887",
+    "CVE-2026-117888",
+    "CVE-2026-117889",
+    "CVE-2026-117890",
+    "CVE-2026-117891",
+    "CVE-2026-117892",
+    "CVE-2026-117893",
+    "CVE-2026-117894",
+    "CVE-2026-117895",
+    "CVE-2026-117896",
+    "CVE-2026-117897",
+    "CVE-2026-117898",
+    "CVE-2026-117899",
+    "CVE-2026-117900",
+    "CVE-2026-117901",
+    "CVE-2026-117902",
+    "CVE-2026-117903",
+    "CVE-2026-117904",
+    "CVE-2026-117905",
+    "CVE-2026-117906",
+    "CVE-2026-117907",
+    "CVE-2026-117908",
+    "CVE-2026-117909",
+    "CVE-2026-117910",
+    "CVE-2026-117911",
+    "CVE-2026-117912",
+    "CVE-2026-117913",
+    "CVE-2026-117914",
+    "CVE-2026-117915",
+    "CVE-2026-117916",
+    "CVE-2026-117917",
+    "CVE-2026-117918",
+    "CVE-2026-117919",
+    "CVE-2026-117920",
+    "CVE-2026-117921",
+    "CVE-2026-117922",
+    "CVE-2026-117923",
+    "CVE-2026-117924",
+    "CVE-2026-117925",
+    "CVE-2026-117926",
+    "CVE-2026-117927",
+    "CVE-2026-117928",
+    "CVE-2026-117929",
+    "CVE-2026-117930",
+    "CVE-2026-117931",
+    "CVE-2026-117932",
+    "CVE-2026-117933",
+    "CVE-2026-117934",
+    "CVE-2026-117935",
+    "CVE-2026-117936",
+    "CVE-2026-117937",
+    "CVE-2026-117938",
+    "CVE-2026-117939",
+    "CVE-2026-117940",
+    "CVE-2026-117941",
+    "CVE-2026-117942",
+    "CVE-2026-117943",
+    "CVE-2026-117944",
+    "CVE-2026-117945",
+    "CVE-2026-117946",
+    "CVE-2026-117947",
+    "CVE-2026-117948",
+    "CVE-2026-117949",
+    "CVE-2026-117950",
+    "CVE-2026-117951",
+    "CVE-2026-117952",
+    "CVE-2026-117953",
+    "CVE-2026-117954",
+    "CVE-2026-117955",
+    "CVE-2026-117956",
+    "CVE-2026-117957",
+    "CVE-2026-117958",
+    "CVE-2026-117959",
+    "CVE-2026-117960",
+    "CVE-2026-117961",
+    "CVE-2026-117962",
+    "CVE-2026-117963",
+    "CVE-2026-117964",
+    "CVE-2026-117965",
+    "CVE-2026-117966",
+    "CVE-2026-117967",
+    "CVE-2026-117968",
+    "CVE-2026-117969",
+    "CVE-2026-117970",
+    "CVE-2026-117971",
+    "CVE-2026-117972",
+    "CVE-2026-117973",
+    "CVE-2026-117974",
+    "CVE-2026-117975",
+    "CVE-2026-117976",
+    "CVE-2026-117977",
+    "CVE-2026-117978",
+    "CVE-2026-117979",
+    "CVE-2026-117980",
+    "CVE-2026-117981",
+    "CVE-2026-117982",
+    "CVE-2026-117983",
+    "CVE-2026-117984",
+    "CVE-2026-117985",
+    "CVE-2026-117986",
+    "CVE-2026-117987",
+    "CVE-2026-117988",
+    "CVE-2026-117989",
+    "CVE-2026-117990",
+    "CVE-2026-117991",
+    "CVE-2026-117992",
+    "CVE-2026-117993",
+    "CVE-2026-117994",
+    "CVE-2026-117995",
+    "CVE-2026-117996",
+    "CVE-2026-117997",
+    "CVE-2026-117998",
+    "CVE-2026-117999",
+    "CVE-2026-118000",
+    "CVE-2026-118002",
+    "CVE-2026-118003",
+    "CVE-2026-118004",
+    "CVE-2026-118174",
+    "CVE-2026-118175",
+    "CVE-2026-118176",
+    "CVE-2026-118177",
+    "CVE-2026-118178",
+    "CVE-2026-118179",
+    "CVE-2026-118180",
+    "CVE-2026-45186",
+    "CVE-2026-93990"
+  ],
+  "published": "2026-11-16T00:00:00Z",
+  "modified": "2026-12-07T07:45:52Z",
+  "details": "Mozilla Thunderbird is a standalone mail and newsgroup client.  \n\nSecurity Fix(es):  \n\n  * libexpat: denial of service via crafted XML input (CVE-2026-45186)\n  * expat: Expat: XML Injection via Malformed UTF-16 Input (CVE-2026-93990)\n  * firefox: thunderbird: Privilege escalation in the DLL Services component (CVE-2026-100801)\n  * firefox: Mitigation bypass in the Enterprise Policies component (CVE-2026-109764)\n  * firefox: Spoofing issue in the DOM: Web Serial component (CVE-2026-109770)\n  * firefox: Mitigation bypass in the File Handling component (CVE-2026-109783)\n  * firefox: thunderbird: Privilege escalation in the Application Update component (CVE-2026-109704)\n  * firefox: Use-after-free in the XML component (CVE-2026-109718)\n  * firefox: Information disclosure in the PDF Viewer component (CVE-2026-109742)\n  * firefox: Incorrect boundary conditions in the JavaScript Engine component (CVE-2026-109715)\n  * firefox: firefox: Sandbox escape via incorrect boundary conditions in Win32 widget (CVE-2026-109740)\n  * firefox: Use-after-free in the Storage: IndexedDB component (CVE-2026-109706)\n  * firefox: Use-after-free in the Crash Reporting component (CVE-2026-109713)\n  * firefox: Use-after-free in the DOM: Core & HTML component (CVE-2026-109724)\n  * firefox: Sandbox escape due to uninitialized memory in the DOM: Web Serial component (CVE-2026-109745)\n  * firefox: Mitigation bypass in the File Handling component (CVE-2026-109782)\n  * firefox: Information disclosure, privilege escalation in the Security: Process Sandboxing component (CVE-2026-109709)\n  * firefox: Sandbox escape, site isolation issue due to incorrect boundary conditions, use-after-free in the Networking component (CVE-2026-109705)\n  * firefox: Use-after-free in the Audio/Video: Playback component (CVE-2026-109738)\n  * firefox: Sandbox escape due to race condition in the Networking component (CVE-2026-109757)\n  * firefox: Use-after-free in the Storage: Bucket File System component (CVE-2026-109741)\n  * firefox: Use-after-free in the JavaScript Engine: JIT component (CVE-2026-109729)\n  * firefox: Other issue in the DOM: File component (CVE-2026-109744)\n  * firefox: Incorrect boundary conditions in the JavaScript Engine component (CVE-2026-109716)\n  * firefox: Race condition, use-after-free in the Graphics: CanvasWebGL component (CVE-2026-109719)\n  * firefox: Incorrect boundary conditions in the Layout component (CVE-2026-109753)\n  * firefox: Integer overflow in the Layout: Text and Fonts component (CVE-2026-109723)\n  * firefox: Privilege escalation in the DOM: Navigation component (CVE-2026-109756)\n  * firefox: JIT miscompilation in the JavaScript Engine: JIT component (CVE-2026-109733)\n  * firefox: thunderbird: Mitigation bypass in the DOM: Security component (CVE-2026-109734)\n  * firefox: Mitigation bypass in the File Handling component (CVE-2026-109763)\n  * firefox: Sandbox escape due to incorrect boundary conditions in the Networking component (CVE-2026-109708)\n  * firefox: Use-after-free in the DOM: Bindings (WebIDL) component (CVE-2026-109717)\n  * firefox: Use-after-free in the DOM: Workers component (CVE-2026-109752)\n  * firefox: Race condition in the XPCOM component (CVE-2026-109776)\n  * firefox: Sandbox escape due to use-after-free in the Networking component (CVE-2026-109707)\n  * firefox: Mitigation bypass in the Networking: HTTP component (CVE-2026-109760)\n  * firefox: JIT miscompilation in the JavaScript: WebAssembly component (CVE-2026-109720)\n  * firefox: Information disclosure in the Storage: IndexedDB component (CVE-2026-109777)\n  * firefox: Use-after-free in the SVG component (CVE-2026-109726)\n  * firefox: Integer overflow in the Graphics component (CVE-2026-109730)\n  * firefox: Use-after-free in the Audio/Video component (CVE-2026-109727)\n  * firefox: Mitigation bypass in the Enterprise Policies component (CVE-2026-109737)\n  * firefox: Mitigation bypass in the Enterprise Policies component (CVE-2026-109766)\n  * firefox: Use-after-free in the DOM: Streams component (CVE-2026-109732)\n  * firefox: Site isolation issue in the Networking component (CVE-2026-109759)\n  * firefox: Privilege escalation in the WebExtensions component (CVE-2026-109778)\n  * firefox: Incorrect boundary conditions in the SVG component (CVE-2026-109762)\n  * firefox: Race condition, use-after-free in the Graphics: Text component (CVE-2026-109765)\n  * firefox: Incorrect boundary conditions in the DOM: Editor component (CVE-2026-109754)\n  * firefox: Information disclosure in the Networking component (CVE-2026-109751)\n  * firefox: Use-after-free in the DOM: Core & HTML component (CVE-2026-109725)\n  * firefox: Sandbox escape due to uninitialized memory in the Graphics component (CVE-2026-109712)\n  * firefox: Use-after-free in the Graphics: Canvas2D component (CVE-2026-109711)\n  * firefox: Frame poisoning in the Layout component (CVE-2026-109736)\n  * firefox: JIT miscompilation in the JavaScript Engine: JIT component (CVE-2026-109722)\n  * firefox: Information disclosure in the Networking component (CVE-2026-109767)\n  * firefox: Denial-of-service in the WebRTC component (CVE-2026-109775)\n  * firefox: Use-after-free in the DOM: Animation component (CVE-2026-109728)\n  * firefox: Denial-of-service in the Printing: Output component (CVE-2026-109781)\n  * firefox: thunderbird: Use-after-free in the Graphics: Text component (CVE-2026-109710)\n  * firefox: thunderbird: Incorrect boundary conditions in the Graphics: Canvas2D component (CVE-2026-109731)\n  * firefox: Incorrect boundary conditions in the JavaScript Engine: JIT component (CVE-2026-109721)\n  * firefox: Privilege escalation in the Panning and Zooming component (CVE-2026-109743)\n  * thunderbird: thunderbird: Arbitrary code execution via integer overflow in libmime (CVE-2026-110247)\n  * thunderbird: Use-after-free in S/MIME decryption during a security device password prompt (CVE-2026-113869)\n  * firefox: thunderbird: Invalid pointer in the JavaScript Engine component (CVE-2026-117910)\n  * firefox: thunderbird: Use-after-free in the Layout: Text and Fonts component (CVE-2026-117876)\n  * firefox: thunderbird: Same-origin policy bypass in the DOM: Navigation component (CVE-2026-117860)\n  * firefox: thunderbird: Sandbox escape due to use-after-free in the Graphics component (CVE-2026-117985)\n  * firefox: thunderbird: Use-after-free in the DOM: Core & HTML component (CVE-2026-117887)\n  * firefox: thunderbird: Use-after-free in the Graphics component (CVE-2026-117987)\n  * firefox: thunderbird: Use-after-free in the DOM: Core & HTML component (CVE-2026-117943)\n  * firefox: thunderbird: Privilege escalation in the DOM: UI Events & Focus Handling component (CVE-2026-117995)\n  * firefox: thunderbird: Use-after-free in the Graphics: ImageLib component (CVE-2026-117908)\n  * firefox: thunderbird: Use-after-free in the Layout component (CVE-2026-117934)\n  * firefox: thunderbird: Use-after-free in the Audio/Video: Playback component (CVE-2026-117905)\n  * firefox: thunderbird: Use-after-free in the Audio/Video component (CVE-2026-117923)\n  * firefox: thunderbird: JIT miscompilation in the JavaScript Engine: JIT component (CVE-2026-117890)\n  * firefox: thunderbird: Incorrect boundary conditions in the Layout: Tables component (CVE-2026-117879)\n  * firefox: thunderbird: Use-after-free in the DOM: Core & HTML component (CVE-2026-117895)\n  * firefox: thunderbird: Use-after-free in the DOM: CSS Object Model component (CVE-2026-117941)\n  * firefox: thunderbird: Mitigation bypass in the DOM: Push Subscriptions component (CVE-2026-117998)\n  * firefox: thunderbird: Use-after-free in the XML component (CVE-2026-117880)\n  * firefox: thunderbird: Use-after-free in the Networking component (CVE-2026-117907)\n  * firefox: thunderbird: Race condition in the IPC component (CVE-2026-117999)\n  * firefox: thunderbird: Use-after-free in the DOM: Editor component (CVE-2026-117900)\n  * firefox: thunderbird: Sandbox escape in the DOM: Networking component (CVE-2026-117868)\n  * firefox: thunderbird: Privilege escalation due to use-after-free in the Graphics: Canvas2D component (CVE-2026-117866)\n  * firefox: thunderbird: Use-after-free in the DOM: Core & HTML component (CVE-2026-117925)\n  * firefox: thunderbird: Use-after-free in the Layout component (CVE-2026-117882)\n  * firefox: thunderbird: Use-after-free in the CSS Parsing and Computation component (CVE-2026-117921)\n  * firefox: thunderbird: Privilege escalation in the Toolkit component (CVE-2026-117981)\n  * firefox: thunderbird: Use-after-free in the SVG component (CVE-2026-117914)\n  * firefox: thunderbird: Incorrect boundary conditions in the Layout: Tables component (CVE-2026-117897)\n  * firefox: thunderbird: Privilege escalation due to incorrect boundary conditions in the Networking component (CVE-2026-117862)\n  * firefox: thunderbird: Use-after-free in the DOM: Core & HTML component (CVE-2026-117896)\n  * firefox: Site isolation issue in the Networking: HTTP component (CVE-2026-117958)\n  * firefox: thunderbird: Incorrect boundary conditions in the DOM: Core & HTML component (CVE-2026-117950)\n  * firefox: thunderbird: Invalid pointer in the JavaScript Engine: JIT component (CVE-2026-117982)\n  * firefox: thunderbird: Use-after-free in the JavaScript: GC component (CVE-2026-117865)\n  * firefox: thunderbird: Use-after-free in the Graphics component (CVE-2026-117986)\n  * firefox: thunderbird: Integer overflow in the Graphics: Text component (CVE-2026-117993)\n  * firefox: thunderbird: Use-after-free in the Graphics component (CVE-2026-117980)\n  * firefox: thunderbird: Use-after-free in the Audio/Video: Playback component (CVE-2026-117911)\n  * firefox: thunderbird: Information disclosure in the Networking: HTTP component (CVE-2026-118000)\n  * firefox: thunderbird: Use-after-free in the Layout component (CVE-2026-117867)\n  * firefox: thunderbird: Same-origin policy bypass in the CSS Parsing and Computation component (CVE-2026-117912)\n  * firefox: thunderbird: Spoofing issue in the DOM: Core & HTML component (CVE-2026-117960)\n  * firefox: thunderbird: Sandbox escape in the Form Manager component (CVE-2026-117864)\n  * firefox: thunderbird: Invalid pointer in the Graphics: WebRender component (CVE-2026-117917)\n  * firefox: thunderbird: Use-after-free in the DOM: Events component (CVE-2026-117931)\n  * firefox: thunderbird: Sandbox escape due to incorrect boundary conditions in the Graphics: CanvasWebGL component (CVE-2026-117988)\n  * firefox: thunderbird: Invalid pointer in the Graphics component (CVE-2026-117871)\n  * firefox: thunderbird: Use-after-free in the JavaScript Engine: JIT component (CVE-2026-117898)\n  * firefox: thunderbird: Use-after-free in the Panning and Zooming component (CVE-2026-117964)\n  * firefox: thunderbird: Incorrect boundary conditions in the Security: PSM component (CVE-2026-117893)\n  * firefox: thunderbird: Privilege escalation due to use-after-free in the WebRTC: Networking component (CVE-2026-117892)\n  * firefox: thunderbird: Use-after-free in the XSLT component (CVE-2026-117916)\n  * firefox: thunderbird: Use-after-free in the Layout: Text and Fonts component (CVE-2026-117902)\n  * firefox: thunderbird: Mitigation bypass in the DOM: Security component (CVE-2026-117967)\n  * firefox: thunderbird: Use-after-free in the XML component (CVE-2026-117947)\n  * firefox: thunderbird: Invalid pointer in the Nimbus Desktop Client component (CVE-2026-117956)\n  * firefox: thunderbird: Use-after-free in the Layout: Scrolling and Overflow component (CVE-2026-117875)\n  * firefox: thunderbird: Sandbox escape due to invalid pointer in the Graphics: WebRender component (CVE-2026-117975)\n  * firefox: thunderbird: Incorrect boundary conditions in the XML component (CVE-2026-117945)\n  * firefox: thunderbird: Use-after-free in the DOM: Core & HTML component (CVE-2026-117901)\n  * firefox: thunderbird: Incorrect boundary conditions in the JavaScript Engine component (CVE-2026-117946)\n  * firefox: thunderbird: Incorrect boundary conditions in the SVG component (CVE-2026-117926)\n  * firefox: thunderbird: Use-after-free in the DOM: Core & HTML component (CVE-2026-117881)\n  * firefox: thunderbird: Invalid pointer in the JavaScript Engine: JIT component (CVE-2026-117969)\n  * firefox: thunderbird: Information disclosure in the CSS Parsing and Computation component (CVE-2026-117992)\n  * firefox: thunderbird: Use-after-free in the DOM: Core & HTML component (CVE-2026-117940)\n  * firefox: thunderbird: Incorrect boundary conditions in the DOM: Service Workers component (CVE-2026-117963)\n  * firefox: thunderbird: Site isolation issue in the DOM: Service Workers component (CVE-2026-117959)\n  * firefox: thunderbird: Other issue, use-after-free in the Storage: IndexedDB component (CVE-2026-117878)\n  * firefox: thunderbird: Use-after-free in the SVG component (CVE-2026-117948)\n  * firefox: thunderbird: Use-after-free in the DOM: Core & HTML component (CVE-2026-117932)\n  * firefox: thunderbird: Incorrect boundary conditions in the Graphics: Text component (CVE-2026-117886)\n  * firefox: thunderbird: Use-after-free in the Layout component (CVE-2026-117938)\n  * firefox: thunderbird: Use-after-free in the SVG component (CVE-2026-117927)\n  * firefox: thunderbird: Use-after-free in the XSLT component (CVE-2026-117924)\n  * firefox: thunderbird: Use-after-free in the DOM: Core & HTML component (CVE-2026-117949)\n  * firefox: thunderbird: Incorrect boundary conditions in the Layout: Scrolling and Overflow component (CVE-2026-117984)\n  * firefox: thunderbird: Use-after-free in the SVG component (CVE-2026-117913)\n  * firefox: thunderbird: Use-after-free in the DOM: Core & HTML component (CVE-2026-117936)\n  * firefox: thunderbird: Invalid pointer in the JavaScript Engine component (CVE-2026-117937)\n  * firefox: thunderbird: Use-after-free in the DOM: HTML Parser component (CVE-2026-117883)\n  * firefox: thunderbird: Use-after-free in the Graphics component (CVE-2026-117972)\n  * firefox: thunderbird: Use-after-free in the Internationalization component (CVE-2026-117874)\n  * firefox: thunderbird: Use-after-free in the Layout: Grid component (CVE-2026-117885)\n  * firefox: thunderbird: Incorrect boundary conditions in the Graphics component (CVE-2026-117978)\n  * firefox: thunderbird: Use-after-free in the Layout component (CVE-2026-117944)\n  * firefox: thunderbird: Information disclosure in the Networking: DNS component (CVE-2026-118003)\n  * firefox: thunderbird: Use-after-free in the DOM: Core & HTML component (CVE-2026-117953)\n  * firefox: thunderbird: Information disclosure due to race condition in the Networking component (CVE-2026-118002)\n  * firefox: thunderbird: Use-after-free in the DOM: HTML Parser component (CVE-2026-117920)\n  * firefox: thunderbird: Use-after-free in the Audio/Video component (CVE-2026-117903)\n  * firefox: thunderbird: Incorrect boundary conditions in the JavaScript Engine: JIT component (CVE-2026-117942)\n  * firefox: thunderbird: Uninitialized memory in the Graphics: Canvas2D component (CVE-2026-117888)\n  * firefox: thunderbird: Incorrect boundary conditions in the WebRTC: Signaling component (CVE-2026-117894)\n  * firefox: thunderbird: Use-after-free in the JavaScript: GC component (CVE-2026-117904)\n  * firefox: thunderbird: JIT miscompilation in the JavaScript: WebAssembly component (CVE-2026-117955)\n  * firefox: thunderbird: Use-after-free in the Networking: WebSockets component (CVE-2026-117922)\n  * firefox: thunderbird: Sandbox escape due to incorrect boundary conditions in the Storage: Quota Manager component (CVE-2026-117962)\n  * firefox: thunderbird: Other issue in the Console component (CVE-2026-117977)\n  * firefox: thunderbird: Use-after-free in the DOM: Bindings (WebIDL) component (CVE-2026-117935)\n  * firefox: thunderbird: Use-after-free in the DOM: Core & HTML component (CVE-2026-117919)\n  * firefox: thunderbird: Use-after-free in the DOM: Core & HTML component (CVE-2026-117869)\n  * firefox: thunderbird: Use-after-free in the JavaScript Engine: JIT component (CVE-2026-117891)\n  * firefox: thunderbird: Use-after-free in the Networking component (CVE-2026-117884)\n  * firefox: thunderbird: Use-after-free in the Networking: HTTP component (CVE-2026-117899)\n  * firefox: thunderbird: Sandbox escape in the DOM: Navigation component (CVE-2026-117861)\n  * firefox: thunderbird: Use-after-free in the JavaScript: GC component (CVE-2026-117909)\n  * firefox: thunderbird: Same-origin policy bypass in the CSS Parsing and Computation component (CVE-2026-117928)\n  * firefox: thunderbird: Frame poisoning in the CSS Parsing and Computation component (CVE-2026-117933)\n  * firefox: thunderbird: Use-after-free in the Graphics component (CVE-2026-117989)\n  * firefox: thunderbird: Use-after-free in the JavaScript: Standard Library component (CVE-2026-117872)\n  * firefox: thunderbird: Incorrect boundary conditions in the JavaScript Engine component (CVE-2026-117889)\n  * firefox: thunderbird: Incorrect boundary conditions in the Graphics: WebRender component (CVE-2026-117979)\n  * firefox: thunderbird: Use-after-free in the DOM: Core & HTML component (CVE-2026-117968)\n  * firefox: thunderbird: Use-after-free in the Graphics component (CVE-2026-117983)\n  * firefox: thunderbird: Use-after-free in the Networking: DNS component (CVE-2026-117973)\n  * firefox: thunderbird: Use-after-free in the DOM: Core & HTML component (CVE-2026-117929)\n  * firefox: thunderbird: Uninitialized memory in the Networking component (CVE-2026-117952)\n  * firefox: thunderbird: Incorrect boundary conditions in the Audio/Video: Playback component (CVE-2026-117873)\n  * firefox: thunderbird: Site isolation issue in the DOM: Navigation component (CVE-2026-117976)\n  * firefox: thunderbird: Use-after-free in the DOM: Core & HTML component (CVE-2026-117951)\n  * firefox: thunderbird: Incorrect boundary conditions in the Layout: Block and Inline component (CVE-2026-117915)\n  * firefox: thunderbird: Incorrect boundary conditions in the CSS Transitions and Animations component (CVE-2026-118004)\n  * firefox: thunderbird: Use-after-free in the JavaScript: GC component (CVE-2026-117994)\n  * firefox: thunderbird: Use-after-free in the XML component (CVE-2026-117939)\n  * firefox: thunderbird: Information disclosure due to uninitialized memory in the Audio/Video component (CVE-2026-117863)\n  * firefox: thunderbird: Incorrect boundary conditions in the Layout: Text and Fonts component (CVE-2026-117961)\n  * firefox: thunderbird: Race condition in the Disability Access APIs component (CVE-2026-117970)\n  * firefox: thunderbird: Use-after-free in the XML component (CVE-2026-117974)\n  * firefox: thunderbird: Site isolation issue in the Networking: HTTP component (CVE-2026-117966)\n  * firefox: thunderbird: Use-after-free in the Graphics: Canvas2D component (CVE-2026-117918)\n  * firefox: thunderbird: Incorrect boundary conditions in the Layout: Text and Fonts component (CVE-2026-117991)\n  * firefox: thunderbird: Sandbox escape due to use-after-free in the Widget component (CVE-2026-117997)\n  * firefox: thunderbird: Incorrect boundary conditions in the WebRTC component (CVE-2026-117996)\n  * firefox: thunderbird: Sandbox escape due to use-after-free in the Print Preview component (CVE-2026-117971)\n  * firefox: thunderbird: Cryptographic issue in the WebRTC: Networking component (CVE-2026-117957)\n  * firefox: thunderbird: Use-after-free in the JavaScript Engine component (CVE-2026-117870)\n  * firefox: thunderbird: Use-after-free in the Layout: Text and Fonts component (CVE-2026-117877)\n  * firefox: thunderbird: Sandbox escape due to incorrect boundary conditions in the Graphics: WebRender component (CVE-2026-117990)\n  * firefox: thunderbird: Same-origin policy bypass in the Address Bar component (CVE-2026-117965)\n  * firefox: thunderbird: Use-after-free in the DOM: Bindings (WebIDL) component (CVE-2026-117930)\n  * firefox: thunderbird: Use-after-free in the CSS Parsing and Computation component (CVE-2026-117906)\n  * firefox: thunderbird: Use-after-free in the Layout: Positioned component (CVE-2026-117954)\n  * thunderbird: Bypass of remote UNC path restriction in mailbox: URLs (CVE-2026-118176)\n  * thunderbird: Calendar discovery accepted local file and remote network share locations (CVE-2026-118177)\n  * thunderbird: Matrix homeserver could redirect the chat session to a local file or network share (CVE-2026-118180)\n  * thunderbird: Content of other messages could be included when replying to a crafted message (CVE-2026-118175)\n  * thunderbird: Displaying a message could load an attacker-chosen URL through an OpenPGP key attachment (CVE-2026-118174)\n  * thunderbird: Request forgery via news: links (CVE-2026-118179)\n  * firefox: thunderbird: RSS feed could redirect its subscription to a local file or network share (CVE-2026-118178)\n\n\nBug Fix(es) and Enhancement(s):  \n\n  * Thunderbird ESR 153 rebase [rhel-8.10.z] (JIRA:RHEL-175190)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:100540",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-100801",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109704",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109705",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109706",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109707",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109708",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109709",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109710",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109711",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109712",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109713",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109715",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109716",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109717",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109718",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109719",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109720",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109721",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109722",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109723",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109724",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109725",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109726",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109727",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109728",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109729",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109730",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109731",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109732",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109733",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109734",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109736",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109737",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109738",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109740",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109741",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109742",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109743",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109744",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109745",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109751",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109752",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109753",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109754",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109756",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109757",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109759",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109760",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109762",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109763",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109764",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109765",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109766",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109767",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109770",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109775",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109776",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109777",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109778",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109781",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109782",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-109783",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-110247",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-113869",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117860",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117861",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117862",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117863",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117864",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117865",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117866",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117867",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117868",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117869",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117870",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117871",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117872",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117873",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117874",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117875",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117876",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117877",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117878",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117879",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117880",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117881",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117882",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117883",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117884",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117885",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117886",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117887",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117888",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117889",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117890",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117891",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117892",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117893",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117894",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117895",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117896",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117897",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117898",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117899",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117900",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117901",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117902",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117903",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117904",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117905",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117906",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117907",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117908",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117909",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117910",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117911",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117912",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117913",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117914",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117915",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117916",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117917",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117918",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117919",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117920",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117921",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117922",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117923",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117924",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117925",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117926",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117927",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117928",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117929",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117930",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117931",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117932",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117933",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117934",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117935",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117936",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117937",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117938",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117939",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117940",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117941",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117942",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117943",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117944",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117945",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117946",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117947",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117948",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117949",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117950",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117951",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117952",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117953",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117954",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117955",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117956",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117957",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117958",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117959",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117960",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117961",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117962",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117963",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117964",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117965",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117966",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117967",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117968",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117969",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117970",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117971",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117972",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117973",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117974",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117975",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117976",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117977",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117978",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117979",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117980",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117981",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117982",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117983",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117984",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117985",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117986",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117987",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117988",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117989",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117990",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117991",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117992",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117993",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117994",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117995",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117996",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117997",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117998",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-117999",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-118000",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-118002",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-118003",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-118004",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-118174",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-118175",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-118176",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-118177",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-118178",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-118179",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-118180",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-45186",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-93990",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2468575",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2538967",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2543116",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550393",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550394",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550396",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550397",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550400",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550401",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550403",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550404",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550405",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550406",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550408",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550410",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550411",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550412",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550413",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550417",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550418",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550419",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550420",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550421",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550422",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550424",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550425",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550426",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550428",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550429",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550430",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550431",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550432",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550433",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550434",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550436",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550438",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550440",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550442",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550444",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550446",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550450",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550451",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550452",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550454",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550455",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550458",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550459",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550461",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550463",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550464",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550465",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550467",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550468",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550469",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550470",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550471",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550472",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550473",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550474",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550475",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550476",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550477",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550478",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550480",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2550753",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2556402",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562012",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562013",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562014",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562016",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562017",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562027",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562029",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562032",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562035",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562037",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562038",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562058",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562068",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562071",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562075",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562095",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562096",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562098",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562100",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562103",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562105",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562106",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562114",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562135",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562148",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562157",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562160",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562162",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562164",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562168",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562172",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562183",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562204",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562206",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562209",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562221",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562227",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562234",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562243",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562250",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562255",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562269",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562276",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562280",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562281",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562284",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562313",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562318",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562320",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562323",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562325",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2562326",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2567087",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/8/ALSA-2026-100540.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

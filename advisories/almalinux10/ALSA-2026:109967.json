@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:109967",
+  "summary": "Moderate: iscsi-initiator-utils security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "iscsi-initiator-utils"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.2.1.11-4.git4b3e853.el10_3.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "iscsi-initiator-utils-iscsiuio"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.2.1.11-4.git4b3e853.el10_3.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "python3-iscsi-initiator-utils"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.2.1.11-4.git4b3e853.el10_3.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-115484",
+    "CVE-2026-115485",
+    "CVE-2026-115486"
+  ],
+  "related": [
+    "CVE-2026-115484",
+    "CVE-2026-115485",
+    "CVE-2026-115486"
+  ],
+  "published": "2026-12-07T00:00:00Z",
+  "modified": "2026-12-08T09:59:12Z",
+  "details": "The iscsi-initiator-utils packages provide the server daemon for the Internet Small Computer System Interface (iSCSI) protocol, as well as the utility programs used to manage it. The iSCSI protocol is a protocol for distributed disk access using SCSI commands sent over Internet Protocol (IP) networks.  \n\nSecurity Fix(es):  \n\n  * open-iscsi: open-iscsi: DHCPv4 option parser heap out-of-bounds read in iscsiuio parse_msg (CVE-2026-115484)\n  * open-iscsi: open-iscsi: DHCPv6 vendor option strlen heap out-of-bounds read and 1-byte write in iscsiuio (CVE-2026-115485)\n  * open-iscsi: open-iscsi: IPv6 Neighbor Discovery missing option length validation in iscsiuio allows ARP table poisoning (CVE-2026-115486)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:109967",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-115484",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-115485",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-115486",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2556265",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2556266",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2556267",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/10/ALSA-2026-109967.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:109354",
+  "summary": "Important: spice security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "spice-server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.14.3-6.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "spice-server-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.14.3-6.el8_10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-105958",
+    "CVE-2026-105959"
+  ],
+  "related": [
+    "CVE-2026-105958",
+    "CVE-2026-105959"
+  ],
+  "published": "2026-12-07T00:00:00Z",
+  "modified": "2026-12-08T10:03:29Z",
+  "details": "The Simple Protocol for Independent Computing Environments (SPICE) is a remote display system built for virtual environments which allows the user to view a computing 'desktop' environment not only on the machine where it is running, but from anywhere on the Internet and from a wide variety of machine architectures.  \n\nSecurity Fix(es):  \n\n  * spice-server: spice-server: heap OOB read/write via unchecked migration data offsets (CVE-2026-105958)\n  * spice-server: spice: Heap buffer overflow via GLZ dictionary max_encoders integer truncation (CVE-2026-105959)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:109354",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-105958",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-105959",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2554007",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2554008",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/8/ALSA-2026-109354.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

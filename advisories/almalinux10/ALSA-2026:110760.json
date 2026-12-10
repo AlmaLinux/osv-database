@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:110760",
+  "summary": "Important: wpa_supplicant security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "wpa_supplicant"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:2.11-5.el10_3.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-78807"
+  ],
+  "related": [
+    "CVE-2026-78807"
+  ],
+  "published": "2026-12-08T00:00:00Z",
+  "modified": "2026-12-10T08:18:14Z",
+  "details": "The wpa_supplicant packages contain an 802.1X Supplicant with support for WEP, WPA, WPA2 (IEEE 802.11i / RSN), and various EAP authentication methods. They implement key negotiation with a WPA Authenticator for client stations and controls the roaming and IEEE 802.11 authentication and association of the WLAN driver.  \n\nSecurity Fix(es):  \n\n  * wpa_supplicant: wpa_supplicant: Security bypass via missing PMKSA validation (CVE-2026-78807)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:110760",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-78807",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2531997",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/10/ALSA-2026-110760.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

@@ -1049,10 +1049,14 @@
       ]
     }
   ],
-  "upstream": [],
-  "related": [],
+  "upstream": [
+    "CVE-2026-144304"
+  ],
+  "related": [
+    "CVE-2026-144304"
+  ],
   "published": "2026-11-30T00:00:00Z",
-  "modified": "2026-12-04T08:48:10Z",
+  "modified": "2026-12-09T20:16:45Z",
   "details": "The fence-agents packages provide a collection of scripts for handling remote power management for cluster devices. They allow failed or unreachable nodes to be forcibly restarted and removed from the cluster.   \n\nSecurity Fix(es):  \n\n  * python-certifi: Distrust eMudhra intermediate CA certificates due to security concerns (BZ#2558237)\n  * python-httplib2: Distrust eMudhra intermediate CA certificates due to security concerns (BZ#2563296)\n  * python-botocore: Distrust eMudhra intermediate CA certificates due to security concerns (BZ#2563310)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
   "references": [
     {
@@ -1074,6 +1078,10 @@
     {
       "url": "https://errata.almalinux.org/10/ALSA-2026-104712.html",
       "type": "ADVISORY"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-144304.html",
+      "type": "REPORT"
     }
   ]
 }

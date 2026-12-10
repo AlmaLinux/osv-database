@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:111466",
+  "summary": "Important: openssl security, bug fix, and enhancement update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "openssl"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:3.5.10-1.el9_9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "openssl-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:3.5.10-1.el9_9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "openssl-libs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:3.5.10-1.el9_9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "openssl-perl"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:3.5.10-1.el9_9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-107493",
+    "CVE-2026-107494",
+    "CVE-2026-107496",
+    "CVE-2026-121482",
+    "CVE-2026-124709",
+    "CVE-2026-35190",
+    "CVE-2026-84785",
+    "CVE-2026-84786",
+    "CVE-2026-88822",
+    "CVE-2026-88823",
+    "CVE-2026-95690",
+    "CVE-2026-95691",
+    "CVE-2026-95692"
+  ],
+  "related": [
+    "CVE-2026-107493",
+    "CVE-2026-107494",
+    "CVE-2026-107496",
+    "CVE-2026-121482",
+    "CVE-2026-124709",
+    "CVE-2026-35190",
+    "CVE-2026-84785",
+    "CVE-2026-84786",
+    "CVE-2026-88822",
+    "CVE-2026-88823",
+    "CVE-2026-95690",
+    "CVE-2026-95691",
+    "CVE-2026-95692"
+  ],
+  "published": "2026-12-09T00:00:00Z",
+  "modified": "2026-12-10T12:10:58Z",
+  "details": "OpenSSL is a toolkit that implements the Secure Sockets Layer (SSL) and Transport Layer Security (TLS) protocols, as well as a full-strength general-purpose cryptography library.  \n\nSecurity Fix(es):  \n\n  * openssl: openssl: Information disclosure via uninitialized memory in QUIC peer detection (CVE-2026-88822)\n  * openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV (CVE-2026-95692)\n  * openssl: OpenSSL: Message authentication bypass via zero-length AAD update (CVE-2026-88823)\n  * openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing (CVE-2026-95691)\n  * openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption (CVE-2026-107496)\n  * openssl: openssl: Denial of Service via memory leak in QUIC stream handling (CVE-2026-124709)\n  * openssl: openssl: Denial of Service via out-of-bounds read during TLS key-share processing (CVE-2026-35190)\n  * openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex (CVE-2026-107493)\n  * openssl: openssl: Denial of Service via crafted CMS or PKCS#7 SignedData message (CVE-2026-121482)\n  * openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing (CVE-2026-84786)\n  * openssl: openssl: Denial of service via crafted out-of-sequence DTLS handshake fragments (CVE-2026-95690)\n  * openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing (CVE-2026-107494)\n  * openssl: OpenSSL: Denial of Service via unbounded out-of-order QUIC stream fragment buffering (CVE-2026-84785)\n\n\nBug Fix(es) and Enhancement(s):  \n\n  * [IBM 9.10 FEAT] openSSL: optimize ML-KEM for the s390x architecture (JIRA:RHEL-136162)\n  * [IBM 9.10 FEAT] POWER performance enhancements for cryptography: OpenSSL (JIRA:RHEL-190361)\n  * Backport openssl/openssl#32636 to AlmaLinux for use by Sequoia (JIRA:RHEL-256734)\n  * Backport ML-DSA support in CMS to OpenSSL [AlmaLinux-9.10] (JIRA:RHEL-289840)\n  * [IBM 9.10 FEAT] openSSL: optimize ML-DSA for the s390x architecture (JIRA:RHEL-136160)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:111466",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-107493",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-107494",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-107496",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-121482",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-124709",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-35190",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-84785",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-84786",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-88822",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-88823",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-95690",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-95691",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-95692",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2570341",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2570545",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2570663",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2570988",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2571133",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2574243",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2574244",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2574245",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2575874",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2576155",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2576156",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2577810",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2583159",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

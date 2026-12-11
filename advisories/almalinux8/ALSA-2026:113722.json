@@ -1,0 +1,414 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:113722",
+  "summary": "Important: kernel-rt security, bug fix, and enhancement update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "kernel-rt"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.18.0-553.197.1.rt7.538.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "kernel-rt-core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.18.0-553.197.1.rt7.538.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "kernel-rt-debug"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.18.0-553.197.1.rt7.538.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "kernel-rt-debug-core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.18.0-553.197.1.rt7.538.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "kernel-rt-debug-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.18.0-553.197.1.rt7.538.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "kernel-rt-debug-modules"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.18.0-553.197.1.rt7.538.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "kernel-rt-debug-modules-extra"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.18.0-553.197.1.rt7.538.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "kernel-rt-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.18.0-553.197.1.rt7.538.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "kernel-rt-modules"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.18.0-553.197.1.rt7.538.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "kernel-rt-modules-extra"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.18.0-553.197.1.rt7.538.el8_10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-143160",
+    "CVE-2026-143526",
+    "CVE-2026-143527",
+    "CVE-2026-143587",
+    "CVE-2026-46324",
+    "CVE-2026-52910",
+    "CVE-2026-74565",
+    "CVE-2026-80837",
+    "CVE-2026-80971",
+    "CVE-2026-89786",
+    "CVE-2026-90013",
+    "CVE-2026-97563",
+    "CVE-2026-98853",
+    "CVE-2026-98899",
+    "CVE-2026-99233",
+    "CVE-2026-99272",
+    "CVE-2026-99283",
+    "CVE-2026-99677",
+    "CVE-2026-99679",
+    "CVE-2026-99935"
+  ],
+  "related": [
+    "CVE-2026-143160",
+    "CVE-2026-143526",
+    "CVE-2026-143527",
+    "CVE-2026-143587",
+    "CVE-2026-46324",
+    "CVE-2026-52910",
+    "CVE-2026-74565",
+    "CVE-2026-80837",
+    "CVE-2026-80971",
+    "CVE-2026-89786",
+    "CVE-2026-90013",
+    "CVE-2026-97563",
+    "CVE-2026-98853",
+    "CVE-2026-98899",
+    "CVE-2026-99233",
+    "CVE-2026-99272",
+    "CVE-2026-99283",
+    "CVE-2026-99677",
+    "CVE-2026-99679",
+    "CVE-2026-99935"
+  ],
+  "published": "2026-12-11T00:00:00Z",
+  "modified": "2026-12-11T17:06:10Z",
+  "details": "The kernel-rt packages provide the Real Time Linux Kernel, which enables fine-tuning for systems with extremely high determinism requirements.  \n\nSecurity Fix(es):  \n\n  * kernel: netfilter: nf_tables: use list_del_rcu for netlink hooks (CVE-2026-46324)\n  * kernel: bpf: Free reuseport cBPF prog after RCU grace period (CVE-2026-52910)\n  * kernel: netfilter: nf_tables: make nft_object rhltable per table (CVE-2026-74565)\n  * kernel: netfilter: nf_tables: don't queue packet path object notifications (CVE-2026-80837)\n  * kernel: ALSA: bcd2000: clear the URB pointers on disconnect (CVE-2026-80971)\n  * kernel: ext4: fix out-of-bounds read in ext4_read_inline_dir() (CVE-2026-89786)\n  * kernel: tracing: Take trace_array reference when opening options file (CVE-2026-90013)\n  * kernel: smb: client: reject out-of-bounds DataOffset in CIFSSMBRead() (CVE-2026-97563)\n  * kernel: net: gso: limit recursive IP-in-IP segmentation (CVE-2026-98853)\n  * kernel: netfilter: ipset: mark the rcu locked areas properly (CVE-2026-98899)\n  * kernel: kernel: Privilege escalation via use-after-free in tracing subsystem (CVE-2026-99233)\n  * kernel: kernel: out-of-bounds read in SMB client via crafted read response (CVE-2026-99272)\n  * kernel: kernel: Denial of Service via premature connection tracking expiration on TCP RST packets (CVE-2026-99283)\n  * kernel: kernel: xfs: Denial of Service via invalid pNFS LAYOUTCOMMIT range (CVE-2026-99679)\n  * kernel: kernel: XFS: information disclosure via improper pNFS layout range validation (CVE-2026-99677)\n  * kernel: kernel: Denial of service via integer overflow in iSCSI TCP subsystem (CVE-2026-99935)\n  * kernel: kernel: Denial of service via race condition in SMC socket diagnostics (CVE-2026-143160)\n  * kernel: kernel: Denial of Service via out-of-bounds memory access in w83792d driver (CVE-2026-143587)\n  * kernel: kernel: Data corruption via unrevoked pNFS file layouts during XFS extent swapping (CVE-2026-143527)\n  * kernel: kernel: Data corruption in XFS via race condition during extent swapping (CVE-2026-143526)\n\n\nBug Fix(es) and Enhancement(s):  \n\n  * AlmaLinux8.10 - KVM/s390/pci: Fix resource leaks and cleanup in error paths (JIRA:RHEL-255936)\n  * Fix reflink bugs in xfs (JIRA:RHEL-315560)\n  * Backport request b82b530740b9 for Bloomberg (#894634) for AlmaLinux-8 (JIRA:RHEL-320805)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:113722",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-143160",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-143526",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-143527",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-143587",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-46324",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-52910",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-74565",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-80837",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-80971",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-89786",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-90013",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-97563",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-98853",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-98899",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-99233",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-99272",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-99283",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-99677",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-99679",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-99935",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2486980",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2490779",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2517088",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2528660",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2532082",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2535077",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2535360",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2541066",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2555206",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2559579",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2565289",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2568632",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2568681",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2577578",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2577579",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2586403",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2589888",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2591825",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2591874",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2591933",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/8/ALSA-2026-113722.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:111464",
+  "summary": "Moderate: luksmeta security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "libluksmeta"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "11-1.el9_9.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "libluksmeta-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "11-1.el9_9.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "luksmeta"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "11-1.el9_9.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-107565",
+    "CVE-2026-111555"
+  ],
+  "related": [
+    "CVE-2026-107565",
+    "CVE-2026-111555"
+  ],
+  "published": "2026-12-09T00:00:00Z",
+  "modified": "2026-12-11T10:02:07Z",
+  "details": "LUKSMeta is a simple library for storing metadata in the LUKSv1 header. The luksmeta package is a dependency of the clevis and tang packages, together providing the Network Bound Disk Encryption (NBDE) in AlmaLinux.  \n\nSecurity Fix(es):  \n\n  * luksmeta: Incomplete gap-boundary and overlap checks in LUKS1 metadata allocator allow data corruption (CVE-2026-107565)\n  * luksmeta: Missing slot-range validation permits out-of-gap device I/O (CVE-2026-111555)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:111464",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-107565",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-111555",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2547930",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2554026",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/9/ALSA-2026-111464.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

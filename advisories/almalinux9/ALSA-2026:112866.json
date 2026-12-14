@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:112866",
+  "summary": "Important: gdm security, bug fix, and enhancement update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "gdm"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:40.1-55.el9_9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "gdm-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:40.1-55.el9_9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "gdm-pam-extensions-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:40.1-55.el9_9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-133445"
+  ],
+  "related": [
+    "CVE-2026-133445"
+  ],
+  "published": "2026-12-10T00:00:00Z",
+  "modified": "2026-12-14T08:28:21Z",
+  "details": "The GNOME Display Manager (GDM) provides the graphical login screen. The screen is shown shortly after boot, after log out, and when switching the current user.  \n\nSecurity Fix(es):  \n\n  * gdm: gdm: Local privilege escalation via crafted environment variable during session reauthentication (CVE-2026-133445)\n\n\nBug Fix(es) and Enhancement(s):  \n\n  * [AlmaLinux-9] Make smartcard method default when smartcad is inserted in login screen (gdm) (JIRA:RHEL-299958)\n  * Unable to switch users with smartcards with virtual terminals disabled (JIRA:RHEL-222550)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:112866",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-133445",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2584516",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/9/ALSA-2026-112866.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

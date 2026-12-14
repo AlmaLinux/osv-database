@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:113988",
+  "summary": "Important: bluez security, bug fix, and enhancement update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "bluez"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.87+2.git8750129efca8-1.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "bluez-cups"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.87+2.git8750129efca8-1.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "bluez-libs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.87+2.git8750129efca8-1.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "bluez-libs-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.87+2.git8750129efca8-1.el10_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "bluez-obexd"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.87+2.git8750129efca8-1.el10_3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-19774",
+    "CVE-2026-80185",
+    "CVE-2026-80186",
+    "CVE-2026-85218"
+  ],
+  "related": [
+    "CVE-2026-19774",
+    "CVE-2026-80185",
+    "CVE-2026-80186",
+    "CVE-2026-85218"
+  ],
+  "published": "2026-12-14T00:00:00Z",
+  "modified": "2026-12-14T11:30:11Z",
+  "details": "The bluez packages contain the following utilities for use in Bluetooth applications: hcitool, hciattach, hciconfig, bluetoothd, l2ping, start scripts (AlmaLinux), and pcmcia configuration files.   \n\nSecurity Fix(es):  \n\n  * bluez: Stack Overflow in name2utf8 causes DoS and potential code execution (CVE-2026-80186)\n  * bluez: sdp-xml: BlueZ 5.86: unprivileged-local and adjacent-LE-peer leads to arbitrary code execution as root (CVE-2026-80185)\n  * bluez: bluez: AVRCP ListPlayerAttributes double stack overflow in avrcp_list_player_attributes_rsp/avrcp_get_current_player_value (CVE-2026-85218)\n  * bluez: BlueZ: Arbitrary Code Execution via A2DP Stack-based Buffer Overflow (CVE-2026-19774)\n\n\nBug Fix(es) and Enhancement(s):  \n\n  * [10.3] Rebase to bluez 5.87 snapshot (JIRA:RHEL-258439)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:113988",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-19774",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-80185",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-80186",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-85218",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2524132",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2524139",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2528163",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2534102",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/10/ALSA-2026-113988.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

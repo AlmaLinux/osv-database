@@ -1,0 +1,540 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:115008",
+  "summary": "Important: webkit2gtk3 security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "webkit2gtk3"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.54.4-1.el9_9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "webkit2gtk3-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.54.4-1.el9_9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "webkit2gtk3-jsc"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.54.4-1.el9_9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "webkit2gtk3-jsc-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.54.4-1.el9_9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-141692",
+    "CVE-2026-141699",
+    "CVE-2026-141704",
+    "CVE-2026-141706",
+    "CVE-2026-141732",
+    "CVE-2026-141736",
+    "CVE-2026-141737",
+    "CVE-2026-141738",
+    "CVE-2026-141759",
+    "CVE-2026-141771",
+    "CVE-2026-141775",
+    "CVE-2026-141779",
+    "CVE-2026-141833",
+    "CVE-2026-141834",
+    "CVE-2026-141835",
+    "CVE-2026-141847",
+    "CVE-2026-141871",
+    "CVE-2026-141877",
+    "CVE-2026-141880",
+    "CVE-2026-141885",
+    "CVE-2026-141892",
+    "CVE-2026-147863",
+    "CVE-2026-147864",
+    "CVE-2026-147865",
+    "CVE-2026-147884",
+    "CVE-2026-147894",
+    "CVE-2026-147903",
+    "CVE-2026-147907",
+    "CVE-2026-147913",
+    "CVE-2026-147915",
+    "CVE-2026-147916",
+    "CVE-2026-147922",
+    "CVE-2026-147941",
+    "CVE-2026-147945",
+    "CVE-2026-147971",
+    "CVE-2026-147987",
+    "CVE-2026-147999",
+    "CVE-2026-148016",
+    "CVE-2026-148037",
+    "CVE-2026-148038",
+    "CVE-2026-148076",
+    "CVE-2026-148106",
+    "CVE-2026-148112",
+    "CVE-2026-148116"
+  ],
+  "related": [
+    "CVE-2026-141692",
+    "CVE-2026-141699",
+    "CVE-2026-141704",
+    "CVE-2026-141706",
+    "CVE-2026-141732",
+    "CVE-2026-141736",
+    "CVE-2026-141737",
+    "CVE-2026-141738",
+    "CVE-2026-141759",
+    "CVE-2026-141771",
+    "CVE-2026-141775",
+    "CVE-2026-141779",
+    "CVE-2026-141833",
+    "CVE-2026-141834",
+    "CVE-2026-141835",
+    "CVE-2026-141847",
+    "CVE-2026-141871",
+    "CVE-2026-141877",
+    "CVE-2026-141880",
+    "CVE-2026-141885",
+    "CVE-2026-141892",
+    "CVE-2026-147863",
+    "CVE-2026-147864",
+    "CVE-2026-147865",
+    "CVE-2026-147884",
+    "CVE-2026-147894",
+    "CVE-2026-147903",
+    "CVE-2026-147907",
+    "CVE-2026-147913",
+    "CVE-2026-147915",
+    "CVE-2026-147916",
+    "CVE-2026-147922",
+    "CVE-2026-147941",
+    "CVE-2026-147945",
+    "CVE-2026-147971",
+    "CVE-2026-147987",
+    "CVE-2026-147999",
+    "CVE-2026-148016",
+    "CVE-2026-148037",
+    "CVE-2026-148038",
+    "CVE-2026-148076",
+    "CVE-2026-148106",
+    "CVE-2026-148112",
+    "CVE-2026-148116"
+  ],
+  "published": "2026-12-15T00:00:00Z",
+  "modified": "2026-12-15T16:39:48Z",
+  "details": "WebKitGTK is the port of the portable web rendering engine WebKit to the GTK platform.  \n\nSecurity Fix(es):  \n\n  * chromium-browser: angle: Uninitialized resource in ANGLE (CVE-2026-148116)\n  * chromium-browser: skia: Out of bounds read in Skia (CVE-2026-141771)\n  * chromium-browser: skia: Incorrect type conversion or cast in Skia (CVE-2026-147863)\n  * chromium-browser: angle: Out of bounds read in ANGLE (CVE-2026-147884)\n  * chromium-browser: angle: Out of bounds read in ANGLE (CVE-2026-147916)\n  * chromium-browser: angle: Uninitialized resource in ANGLE (CVE-2026-141833)\n  * chromium-browser: skia: Improper control of a resource through its lifetime in Skia (CVE-2026-147865)\n  * chromium-browser: angle: Buffer overflow in ANGLE (CVE-2026-141736)\n  * chromium-browser: skia: Use of released resource in Skia (CVE-2026-147903)\n  * chromium-browser: skia: Uninitialized resource in Skia (CVE-2026-148016)\n  * chromium-browser: angle: Uninitialized resource in ANGLE (CVE-2026-147915)\n  * chromium-browser: skia: Buffer overflow in Skia (CVE-2026-141834)\n  * chromium-browser: skia: Buffer overflow in Skia (CVE-2026-141759)\n  * chromium-browser: angle: Uninitialized resource in ANGLE (CVE-2026-148112)\n  * chromium-browser: angle: Uninitialized resource in ANGLE (CVE-2026-147894)\n  * chromium-browser: skia: Uninitialized resource in Skia (CVE-2026-141699)\n  * chromium-browser: skia: Out of bounds read in Skia (CVE-2026-141737)\n  * chromium-browser: skia: Uninitialized resource in Skia (CVE-2026-147971)\n  * chromium-browser: angle: Incorrect reference resolution in ANGLE (CVE-2026-147945)\n  * chromium-browser: angle: Out of bounds write in ANGLE (CVE-2026-147941)\n  * chromium-browser: skia: Out of bounds read in Skia (CVE-2026-141704)\n  * chromium-browser: angle: Use of uninitialized variable in ANGLE (CVE-2026-147922)\n  * chromium-browser: angle: Use after free in ANGLE (CVE-2026-148037)\n  * chromium-browser: skia: Uninitialized resource in Skia (CVE-2026-141871)\n  * chromium-browser: angle: Uninitialized resource in ANGLE (CVE-2026-147907)\n  * chromium-browser: skia: Use after free in Skia (CVE-2026-141847)\n  * chromium-browser: skia: Buffer overflow in Skia (CVE-2026-141775)\n  * chromium-browser: skia: Uninitialized resource in Skia (CVE-2026-147999)\n  * chromium-browser: angle: Use after free in ANGLE (CVE-2026-141738)\n  * chromium-browser: skia: Out of bounds read in Skia (CVE-2026-148038)\n  * chromium-browser: skia: Buffer overflow in Skia (CVE-2026-141835)\n  * chromium-browser: angle: Use after free in ANGLE (CVE-2026-147913)\n  * chromium-browser: skia: Integer overflow in Skia (CVE-2026-141877)\n  * chromium-browser: skia: Uninitialized resource in Skia (CVE-2026-141779)\n  * chromium-browser: angle: Buffer overflow in ANGLE (CVE-2026-141885)\n  * chromium-browser: angle: Buffer overflow in ANGLE (CVE-2026-148106)\n  * chromium-browser: skia: Information leak in Skia (CVE-2026-141706)\n  * chromium-browser: angle: Out of bounds write in ANGLE (CVE-2026-141692)\n  * chromium-browser: angle: Uninitialized resource in ANGLE (CVE-2026-141892)\n  * chromium-browser: skia: Out of bounds read in Skia (CVE-2026-148076)\n  * chromium-browser: angle: Uninitialized resource in ANGLE (CVE-2026-147864)\n  * chromium-browser: angle: Memory corruption in ANGLE (CVE-2026-147987)\n  * chromium-browser: skia: Use after free in Skia (CVE-2026-141732)\n  * chromium-browser: skia: Uninitialized resource in Skia (CVE-2026-141880)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:115008",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141692",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141699",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141704",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141706",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141732",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141736",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141737",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141738",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141759",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141771",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141775",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141779",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141833",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141834",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141835",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141847",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141871",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141877",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141880",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141885",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141892",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-147863",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-147864",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-147865",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-147884",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-147894",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-147903",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-147907",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-147913",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-147915",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-147916",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-147922",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-147941",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-147945",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-147971",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-147987",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-147999",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-148016",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-148037",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-148038",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-148076",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-148106",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-148112",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-148116",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594289",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594337",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594391",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594426",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594430",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594432",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594464",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594492",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594580",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594621",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594677",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594695",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594696",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594741",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594772",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594805",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594826",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594860",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594880",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594884",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594891",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594904",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594905",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594906",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594914",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594922",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594927",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594934",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594957",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594975",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594982",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2595030",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2595040",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2595050",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2595083",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2595106",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2595108",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2595110",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2595111",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2595145",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2595158",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2595165",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2595235",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2595290",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/9/ALSA-2026-115008.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

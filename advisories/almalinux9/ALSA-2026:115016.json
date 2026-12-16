@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:115016",
+  "summary": "Important: expat security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "expat"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.5.0-9.el9_9.11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "expat-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.5.0-9.el9_9.11"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-128241",
+    "CVE-2026-137992"
+  ],
+  "related": [
+    "CVE-2026-128241",
+    "CVE-2026-137992"
+  ],
+  "published": "2026-12-15T00:00:00Z",
+  "modified": "2026-12-16T11:30:34Z",
+  "details": "Expat is a C library for parsing XML documents.  \n\nSecurity Fix(es):  \n\n  * expat: libexpat xmlwf through 2.10.0 Symlink Following via -d Output Directory (CVE-2026-128241)\n  * expat: expat: Denial of Service via duplicate XML attribute declarations (CVE-2026-137992)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:115016",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-128241",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-137992",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2573051",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2585559",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/9/ALSA-2026-115016.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

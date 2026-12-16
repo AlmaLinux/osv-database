@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:113965",
+  "summary": "Low: gnupg2 security, bug fix, and enhancement update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "gnupg2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.3.3-6.el9_9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "gnupg2-smime"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.3.3-6.el9_9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-105712"
+  ],
+  "related": [
+    "CVE-2026-105712"
+  ],
+  "published": "2026-12-14T00:00:00Z",
+  "modified": "2026-12-16T11:29:28Z",
+  "details": "The GNU Privacy Guard (GnuPG or GPG) is a tool for encrypting data and creating digital signatures, compliant with OpenPGP and S/MIME standards.  \n\nSecurity Fix(es):  \n\n  * gnupg2: gnupg: Arbitrary file overwrite via symlink traversal in gpgtar (CVE-2026-105712)\n\n\nBug Fix(es) and Enhancement(s):  \n\n  * backport of GnuPG post-import signature verification fix (JIRA:RHEL-306389)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:113965",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-105712",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2546069",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/9/ALSA-2026-113965.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

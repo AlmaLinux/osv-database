@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:116481",
+  "summary": "Important: mod_md security, bug fix, and enhancement update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "mod_md"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:2.4.26-7.el10_3.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-106023"
+  ],
+  "related": [
+    "CVE-2026-106023"
+  ],
+  "published": "2026-12-16T00:00:00Z",
+  "modified": "2026-12-16T09:38:55Z",
+  "details": "This module manages common properties of domains for one or more virtual hosts. Specifically it can use the ACME protocol to automate certificate provisioning. Certificates will be configured for managed domains and their virtual hosts automatically, including at renewal.  \n\nSecurity Fix(es):  \n\n  * mod_md: httpd: Denial of Service via NULL pointer dereference in mod_md (CVE-2026-106023)\n\n\nBug Fix(es) and Enhancement(s):  \n\n  * mod_md reaches 'Memory allocation failed' after polling and waiting for an order's validation [rhel-10.3.z] (JIRA:RHEL-290843)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:116481",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-106023",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2571739",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/10/ALSA-2026-116481.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

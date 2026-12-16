@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:116583",
+  "summary": "Important: mod_security security, bug fix, and enhancement update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "mod_security"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.9.6-4.el9_9.3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "mod_security-mlogc"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.9.6-4.el9_9.3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-104269"
+  ],
+  "related": [
+    "CVE-2026-104269"
+  ],
+  "published": "2026-12-16T00:00:00Z",
+  "modified": "2026-12-16T21:36:47Z",
+  "details": "ModSecurity is an open source intrusion detection and prevention engine for web applications.  \n\nSecurity Fix(es):  \n\n  * modsecurity: mod_security: ModSecurity: Security inspection bypass via multipart filename parameter discrepancy (CVE-2026-104269)\n\n\nBug Fix(es) and Enhancement(s):  \n\n  * Fix in RHEL-30628 [mod_security] breaks SecAuditLog creation when placed inside VirtualHost in AlmaLinux 9.8 [rhel-9.9.z] (JIRA:RHEL-316024)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:116583",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-104269",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2567712",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/9/ALSA-2026-116583.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

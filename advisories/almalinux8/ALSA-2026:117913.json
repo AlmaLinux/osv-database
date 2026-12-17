@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:117913",
+  "summary": "Important: redis:6 security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "redis"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.2.24-3.module_el8.10.0+4413+c276f18d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "redis-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.2.24-3.module_el8.10.0+4413+c276f18d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "redis-doc"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.2.24-3.module_el8.10.0+4413+c276f18d"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-125939",
+    "CVE-2026-125944",
+    "CVE-2026-125945"
+  ],
+  "related": [
+    "CVE-2026-125939",
+    "CVE-2026-125944",
+    "CVE-2026-125945"
+  ],
+  "published": "2026-12-17T00:00:00Z",
+  "modified": "2026-12-17T12:38:05Z",
+  "details": "Redis is an advanced key-value store. It is often referred to as a data-structure server since keys can contain strings, hashes, lists, sets, and sorted sets. For performance, Redis works with an in-memory data set. You can persist it either by dumping the data set to disk every once in a while, or by appending each command to a log.  \n\nSecurity Fix(es):  \n\n  * valkey: Valkey Sentinel: Arbitrary code execution via configuration directive injection (CVE-2026-125945)\n  * valkey: Valkey: Arbitrary code execution via improper connection cleanup in script debugger (CVE-2026-125939)\n  * valkey: Valkey: Credential disclosure via spoofed Sentinel configuration messages (CVE-2026-125944)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:117913",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-125939",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-125944",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-125945",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2598045",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2598046",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2598047",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/8/ALSA-2026-117913.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

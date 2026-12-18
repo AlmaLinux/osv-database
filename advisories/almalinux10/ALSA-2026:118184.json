@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:118184",
+  "summary": "Important: postgresql-odbc security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "postgresql-odbc"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "18.00.0009-1.el10_3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-149018",
+    "CVE-2026-149019",
+    "CVE-2026-149020"
+  ],
+  "related": [
+    "CVE-2026-149018",
+    "CVE-2026-149019",
+    "CVE-2026-149020"
+  ],
+  "published": "2026-12-17T00:00:00Z",
+  "modified": "2026-12-18T08:54:33Z",
+  "details": "This package includes the driver needed for applications to access a PostgreSQL system via ODBC (Open Database Connectivity).  \n\nSecurity Fix(es):  \n\n  * psqlodbc: psqlodbc: Privilege escalation via insecure SQL query and schema resolution (CVE-2026-149020)\n  * psqlodbc: psqlodbc: Arbitrary database command execution via improper query and buffer handling (CVE-2026-149019)\n  * postgresql-odbc: postgresql-odbc: SQL injection via improper input escaping (CVE-2026-149018)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:118184",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-149018",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-149019",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-149020",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2595762",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2595763",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2595773",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/10/ALSA-2026-118184.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

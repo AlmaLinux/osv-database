@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:120230",
+  "summary": "Important: criu security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "criu-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.2-10.el10_3.alma.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-119614"
+  ],
+  "related": [
+    "CVE-2026-119614"
+  ],
+  "published": "2026-12-21T00:00:00Z",
+  "modified": "2026-12-21T15:22:02Z",
+  "details": "The criu packages provide the Checkpoint/Restore in User Space (CRIU) function, which provides the possibility to checkpoint and restore processes or groups of processes. This in turn allows improved fault tolerance or high availability (HA) of a system by restoring a failed process to its state in an earlier point in time.  \n\nSecurity Fix(es):  \n\n  * criu: criu: external mount key delimiter injection allows host path bind-mount on restore (CVE-2026-119614)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:120230",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-119614",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2563961",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/10/ALSA-2026-120230.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

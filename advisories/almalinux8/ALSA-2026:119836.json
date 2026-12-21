@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:119836",
+  "summary": "Important: httpd:2.4 security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "mod_http2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.15.7-10.module_el8.10.0+4430+d99a02bd.9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "mod_md"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:2.0.8-8.module_el8.10.0+4430+d99a02bd.5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-106165",
+    "CVE-2026-121991",
+    "CVE-2026-130807"
+  ],
+  "related": [
+    "CVE-2026-106165",
+    "CVE-2026-121991",
+    "CVE-2026-130807"
+  ],
+  "published": "2026-12-21T00:00:00Z",
+  "modified": "2026-12-21T09:54:21Z",
+  "details": "The httpd packages provide the Apache HTTP Server, a powerful, efficient, and extensible web server.  \n\nSecurity Fix(es):  \n\n  * httpd: mod_ssl HTTP/2 per-location authentication bypass (CVE-2026-106165)\n  * httpd: mod_ssl UAF in connection shutdown with HTTP/2 (CVE-2026-130807)\n  * httpd: mod_ssl: use after free affecting ssl_callback_SSLVerify with per-directory SSLVerifyClient (CVE-2026-121991)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:119836",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-106165",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-121991",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-130807",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594207",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594208",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2594209",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/8/ALSA-2026-119836.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

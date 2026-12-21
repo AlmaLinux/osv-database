@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:119869",
+  "summary": "Important: crun security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "crun"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.31-1.el10_3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-115520"
+  ],
+  "related": [
+    "CVE-2026-115520"
+  ],
+  "published": "2026-12-21T00:00:00Z",
+  "modified": "2026-12-21T10:57:51Z",
+  "details": "crun is a OCI runtime  \n\nSecurity Fix(es):  \n\n  * github.com/containers/crun: crun: container image can bypass the read-only rootfs remount via a volume over /proc/1 (CVE-2026-115520)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:119869",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-115520",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2559208",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/10/ALSA-2026-119869.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

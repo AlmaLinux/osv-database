@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:120404",
+  "summary": "Important: sqlite security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "lemon"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.26.0-29.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "sqlite"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.26.0-29.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "sqlite-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.26.0-29.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "sqlite-doc"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.26.0-29.el8_10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:8",
+        "name": "sqlite-libs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.26.0-29.el8_10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-154739",
+    "CVE-2026-154740",
+    "CVE-2026-154741",
+    "CVE-2026-154742"
+  ],
+  "related": [
+    "CVE-2026-154739",
+    "CVE-2026-154740",
+    "CVE-2026-154741",
+    "CVE-2026-154742"
+  ],
+  "published": "2026-12-21T00:00:00Z",
+  "modified": "2026-12-21T15:26:35Z",
+  "details": "SQLite is a C library that implements an SQL database engine. A large subset of SQL92 is supported. A complete database is stored in a single disk file. The API is designed for convenience and ease of use. Applications that link against SQLite can enjoy the power and flexibility of an SQL database without the administrative hassles of supporting a separate database server.  \n\nSecurity Fix(es):  \n\n  * sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries (CVE-2026-154739)\n  * sqlite: SQLite: Information disclosure via out-of-bounds read in FTS5 extension (CVE-2026-154742)\n  * sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5 (CVE-2026-154740)\n  * sqlite: sqlite: information disclosure via use-after-free in FTS5 (CVE-2026-154741)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:120404",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-154739",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-154740",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-154741",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-154742",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2601436",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2601448",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2601449",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2601457",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/8/ALSA-2026-120404.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:117426",
+  "summary": "Important: libxml2 security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "libxml2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.12.5-15.el10_3.3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "libxml2-devel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.12.5-15.el10_3.3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "libxml2-static"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.12.5-15.el10_3.3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:10",
+        "name": "python3-libxml2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.12.5-15.el10_3.3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-137067",
+    "CVE-2026-137068",
+    "CVE-2026-137072",
+    "CVE-2026-137073",
+    "CVE-2026-137082"
+  ],
+  "related": [
+    "CVE-2026-137067",
+    "CVE-2026-137068",
+    "CVE-2026-137072",
+    "CVE-2026-137073",
+    "CVE-2026-137082"
+  ],
+  "published": "2026-12-16T00:00:00Z",
+  "modified": "2026-12-22T12:23:27Z",
+  "details": "The libxml2 library is a development toolbox providing the implementation of various XML standards.  \n\nSecurity Fix(es):  \n\n  * libxml2: libxml2: Denial of Service via use-after-free in XML reader (CVE-2026-137072)\n  * libxml2: libxml2: Denial of Service via use-after-free in reused XML text reader (CVE-2026-137068)\n  * libxml2: libxml2: Denial of Service via parser context reuse (CVE-2026-137082)\n  * libxml2: libxml2: Denial of Service via use-after-free during XML reader reuse (CVE-2026-137067)\n  * libxml2: libxml2: Arbitrary code execution via double free in xmlReaderNewWalker() (CVE-2026-137073)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:117426",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2584448",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2584457",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2584465",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2584481",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2584482",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/10/ALSA-2026-117426.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-137067.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-137068.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-137072.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-137073.html",
+      "type": "REPORT"
+    }
+  ]
+}

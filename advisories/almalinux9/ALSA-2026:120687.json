@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:120687",
+  "summary": "Important: evince security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "evince"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "40.5-5.el9_9.2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "evince-libs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "40.5-5.el9_9.2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "evince-nautilus"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "40.5-5.el9_9.2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "evince-previewer"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "40.5-5.el9_9.2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "evince-thumbnailer"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "40.5-5.el9_9.2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-149759",
+    "CVE-2026-151237",
+    "CVE-2026-151718",
+    "CVE-2026-46529"
+  ],
+  "related": [
+    "CVE-2026-149759",
+    "CVE-2026-151237",
+    "CVE-2026-151718",
+    "CVE-2026-46529"
+  ],
+  "published": "2026-12-21T00:00:00Z",
+  "modified": "2026-12-22T07:57:01Z",
+  "details": "The evince packages provide a simple multi-page document viewer for Portable Document Format (PDF), PostScript (PS), Encapsulated PostScript (EPS) files, and, with additional back-ends, also the Device Independent File format (DVI) files.  \n\nSecurity Fix(es):  \n\n  * evince: evince: heap out-of-bounds write in DVI PK font decoder (CVE-2026-149759)\n  * evince: evince: incomplete CVE-2026-46529 fix allows argument injection via desktop field codes in ev_spawn (CVE-2026-151237)\n  * evince: evince: out-of-bounds writes in DVI backend TFM/GF/VF/PK font parsers (CVE-2026-151718)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:120687",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-149759",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-151237",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-151718",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2596483",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2597839",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2599339",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/9/ALSA-2026-120687.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

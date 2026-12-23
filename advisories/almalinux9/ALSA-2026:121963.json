@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.7.0",
+  "id": "ALSA-2026:121963",
+  "summary": "Important: nodejs:26 security, bug fix, and enhancement update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "nodejs-nodemon"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.1.14-2.module_el9.9.0+304+ff00f651"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "nodejs-packaging"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2021.06-6.module_el9.9.0+304+ff00f651"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "AlmaLinux:9",
+        "name": "nodejs-packaging-bundler"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2021.06-6.module_el9.9.0+304+ff00f651"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-143945",
+    "CVE-2026-154739",
+    "CVE-2026-154740"
+  ],
+  "related": [
+    "CVE-2026-143945",
+    "CVE-2026-154739",
+    "CVE-2026-154740"
+  ],
+  "published": "2026-12-22T00:00:00Z",
+  "modified": "2026-12-23T07:32:48Z",
+  "details": "Node.js is a software development platform for building fast and scalable network applications in the JavaScript programming language.   \n\nSecurity Fix(es):  \n\n  * sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries (CVE-2026-154739)\n  * sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5 (CVE-2026-154740)\n  * nodejs: Node.js: Arbitrary code execution via malformed JSON parsing (CVE-2026-143945)\n\n\nBug Fix(es) and Enhancement(s):  \n\n  * nodejs:26/nodejs: Rebase to Node.js 26.15.1 [rhel-9.9.z] (JIRA:RHEL-335526)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
+  "references": [
+    {
+      "url": "https://access.redhat.com/errata/RHSA-2026:121963",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-143945",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-154739",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://access.redhat.com/security/cve/CVE-2026-154740",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2601436",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2601449",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://bugzilla.redhat.com/2602251",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://errata.almalinux.org/9/ALSA-2026-121963.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

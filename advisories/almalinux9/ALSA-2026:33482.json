@@ -540,7 +540,9 @@
     "CVE-2026-44168",
     "CVE-2026-44170",
     "CVE-2026-44171",
+    "CVE-2026-44172",
     "CVE-2026-44173",
+    "CVE-2026-47064",
     "CVE-2026-48163",
     "CVE-2026-48165",
     "CVE-2026-49261"
@@ -549,13 +551,15 @@
     "CVE-2026-44168",
     "CVE-2026-44170",
     "CVE-2026-44171",
+    "CVE-2026-44172",
     "CVE-2026-44173",
+    "CVE-2026-47064",
     "CVE-2026-48163",
     "CVE-2026-48165",
     "CVE-2026-49261"
   ],
   "published": "2026-06-30T00:00:00Z",
-  "modified": "2026-11-05T22:05:56Z",
+  "modified": "2026-12-22T17:59:34Z",
   "details": "MariaDB is a multi-user, multi-threaded SQL database server that is binary compatible with MySQL.   \n\nSecurity Fix(es):  \n\n  * mariadb: MariaDB Server: Arbitrary code execution via wsrep_notify_cmd (CVE-2026-49261)\n\n\nBug Fix(es) and Enhancement(s):  \n\n  * [AlmaLinux9][tracker] Rebase Galera to 26.4.27 MariaDB:10.11 (JIRA:AlmaLinux-140363)\n  * Rebase MariaDB 10.11 to 10.11.18 in AlmaLinux9 (JIRA:AlmaLinux-183087)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
   "references": [
     {
@@ -587,7 +591,15 @@
       "type": "REPORT"
     },
     {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-44172.html",
+      "type": "REPORT"
+    },
+    {
       "url": "https://www.redhat.com/security/data/cve/CVE-2026-44173.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-47064.html",
       "type": "REPORT"
     },
     {

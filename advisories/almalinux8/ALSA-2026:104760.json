@@ -309,27 +309,57 @@
     }
   ],
   "upstream": [
+    "CVE-2026-101770",
+    "CVE-2026-101797",
+    "CVE-2026-102523",
     "CVE-2026-107814",
+    "CVE-2026-107815",
+    "CVE-2026-107816",
+    "CVE-2026-107817",
     "CVE-2026-107818",
     "CVE-2026-107821",
+    "CVE-2026-107822",
     "CVE-2026-107823",
+    "CVE-2026-47023",
+    "CVE-2026-60184",
+    "CVE-2026-60331",
+    "CVE-2026-60585",
+    "CVE-2026-60747",
+    "CVE-2026-61081",
+    "CVE-2026-85745",
     "CVE-2026-85746",
+    "CVE-2026-85985",
     "CVE-2026-86047",
     "CVE-2026-92262",
     "CVE-2026-97380"
   ],
   "related": [
+    "CVE-2026-101770",
+    "CVE-2026-101797",
+    "CVE-2026-102523",
     "CVE-2026-107814",
+    "CVE-2026-107815",
+    "CVE-2026-107816",
+    "CVE-2026-107817",
     "CVE-2026-107818",
     "CVE-2026-107821",
+    "CVE-2026-107822",
     "CVE-2026-107823",
+    "CVE-2026-47023",
+    "CVE-2026-60184",
+    "CVE-2026-60331",
+    "CVE-2026-60585",
+    "CVE-2026-60747",
+    "CVE-2026-61081",
+    "CVE-2026-85745",
     "CVE-2026-85746",
+    "CVE-2026-85985",
     "CVE-2026-86047",
     "CVE-2026-92262",
     "CVE-2026-97380"
   ],
   "published": "2026-11-30T00:00:00Z",
-  "modified": "2026-12-04T12:10:58Z",
+  "modified": "2026-12-22T19:14:56Z",
   "details": "MariaDB is a multi-user, multi-threaded SQL database server that is binary compatible with MySQL.   \n\nSecurity Fix(es):  \n\n  * mariadb: mariadb: Arbitrary code execution via insecure service account home directory (CVE-2026-107814)\n  * mariadb: mariadb: Arbitrary code execution via crafted FRM metadata (CVE-2026-107821)\n  * mariadb: mariadb: Privilege escalation via environment variable injection during service restart (CVE-2026-107818)\n  * mariadb: mariadb: Privilege escalation via unescaped newlines in view parser (CVE-2026-107823)\n  * mariadb: mariadb: Privilege escalation via empty password in GRANT PROXY statement (CVE-2026-97380)\n  * mariadb: MariaDB: Numerous issues caused by historical #mysql50# tablename encoding bypass. (CVE-2026-92262)\n  * mariadb: MariaDB: Out-of-bound buffer write on in `ST_AsText` of nested GeometryCollections (CVE-2026-85746)\n  * mariadb: mariadb: SQL injection via improper identifier quoting (CVE-2026-86047)\n\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.\n",
   "references": [
     {
@@ -403,6 +433,66 @@
     {
       "url": "https://errata.almalinux.org/8/ALSA-2026-104760.html",
       "type": "ADVISORY"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-101770.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-101797.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-102523.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-107815.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-107816.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-107817.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-107822.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-47023.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-60184.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-60331.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-60585.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-60747.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-61081.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-85745.html",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://www.redhat.com/security/data/cve/CVE-2026-85985.html",
+      "type": "REPORT"
     }
   ]
 }
